@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:12:15.938838+00:00",
+  "updated": "2026-12-06T07:57:39.720093+00:00",
   "period": "weekly",
   "label": "本周",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "full_description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 8225,
+      "stars": 10337,
       "stars_gained": 0,
-      "forks": 668,
+      "forks": 817,
       "topics": [
         "3d",
         "3mf",
@@ -24,39 +24,8 @@
         "step"
       ],
       "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-05T08:11:40Z",
+      "updated_at": "2026-12-06T07:57:37Z",
       "rank": 1
-    },
-    {
-      "name": "seeARMS/keystone",
-      "url": "https://github.com/seeARMS/keystone",
-      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "full_description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "language": "Python",
-      "stars": 814,
-      "stars_gained": 0,
-      "forks": 98,
-      "topics": [
-        "ai-key",
-        "computer-vision",
-        "home-assistant",
-        "homelab",
-        "local-ai",
-        "nvr",
-        "ollama",
-        "onvif",
-        "pgvector",
-        "proxmox",
-        "security-camera",
-        "self-hosted",
-        "ubiquiti",
-        "unifi",
-        "unifi-protect",
-        "unraid"
-      ],
-      "created_at": "2026-12-01T19:40:17Z",
-      "updated_at": "2026-12-05T08:11:07Z",
-      "rank": 2
     },
     {
       "name": "rinbayconra1977/mit-institute-free-ai-api",
@@ -64,9 +33,9 @@
       "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
       "full_description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
       "language": "",
-      "stars": 491,
+      "stars": 1228,
       "stars_gained": 0,
-      "forks": 10,
+      "forks": 26,
       "topics": [
         "ai-api",
         "ai-models",
@@ -90,8 +59,8 @@
         "opencode"
       ],
       "created_at": "2026-12-04T15:01:52Z",
-      "updated_at": "2026-12-05T08:10:55Z",
-      "rank": 3
+      "updated_at": "2026-12-06T07:44:22Z",
+      "rank": 2
     },
     {
       "name": "okimesem1983/blender-ai-mcp-addon",
@@ -99,9 +68,9 @@
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
       "full_description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
       "language": "",
-      "stars": 488,
+      "stars": 1211,
       "stars_gained": 0,
-      "forks": 2,
+      "forks": 3,
       "topics": [
         "ai-agents",
         "ai-assistant",
@@ -125,7 +94,38 @@
         "opencode"
       ],
       "created_at": "2026-12-04T15:18:15Z",
-      "updated_at": "2026-12-05T08:10:46Z",
+      "updated_at": "2026-12-06T07:56:01Z",
+      "rank": 3
+    },
+    {
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "full_description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "language": "Python",
+      "stars": 1121,
+      "stars_gained": 0,
+      "forks": 127,
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
+      "created_at": "2026-12-01T19:40:17Z",
+      "updated_at": "2026-12-06T07:49:51Z",
       "rank": 4
     },
     {
@@ -134,9 +134,9 @@
       "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
       "full_description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
       "language": "Jupyter Notebook",
-      "stars": 399,
+      "stars": 445,
       "stars_gained": 0,
-      "forks": 38,
+      "forks": 41,
       "topics": [
         "chinese",
         "deep-learning",
@@ -149,8 +149,34 @@
         "tutorial"
       ],
       "created_at": "2026-12-01T09:45:30Z",
-      "updated_at": "2026-12-05T07:50:46Z",
+      "updated_at": "2026-12-06T07:47:58Z",
       "rank": 5
+    },
+    {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+      "full_description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+      "language": "Python",
+      "stars": 430,
+      "stars_gained": 0,
+      "forks": 36,
+      "topics": [
+        "deep-learning",
+        "i-jepa",
+        "jepa",
+        "model-based-rl",
+        "python",
+        "pytorch",
+        "representation-learning",
+        "self-supervised-learning",
+        "v-jepa",
+        "vision-transformer",
+        "world-models"
+      ],
+      "created_at": "2026-11-30T16:35:05Z",
+      "updated_at": "2026-12-06T07:56:10Z",
+      "rank": 6
     },
     {
       "name": "matheusmongarde/zapflow",
@@ -158,9 +184,9 @@
       "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "full_description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
       "language": "JavaScript",
-      "stars": 363,
+      "stars": 389,
       "stars_gained": 0,
-      "forks": 99,
+      "forks": 111,
       "topics": [
         "ai-agents",
         "baileys",
@@ -184,33 +210,7 @@
         "whatsapp-crm"
       ],
       "created_at": "2026-12-02T01:45:35Z",
-      "updated_at": "2026-12-05T05:57:35Z",
-      "rank": 6
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-      "full_description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-      "language": "Python",
-      "stars": 324,
-      "stars_gained": 0,
-      "forks": 27,
-      "topics": [
-        "deep-learning",
-        "i-jepa",
-        "jepa",
-        "model-based-rl",
-        "python",
-        "pytorch",
-        "representation-learning",
-        "self-supervised-learning",
-        "v-jepa",
-        "vision-transformer",
-        "world-models"
-      ],
-      "created_at": "2026-11-30T16:35:05Z",
-      "updated_at": "2026-12-05T08:08:44Z",
+      "updated_at": "2026-12-06T03:42:57Z",
       "rank": 7
     },
     {
@@ -219,9 +219,9 @@
       "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
       "full_description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
       "language": "HTML",
-      "stars": 239,
+      "stars": 258,
       "stars_gained": 0,
-      "forks": 38,
+      "forks": 40,
       "topics": [
         "claude-code",
         "codex",
@@ -233,7 +233,7 @@
         "vibe-coding"
       ],
       "created_at": "2026-11-30T14:56:27Z",
-      "updated_at": "2026-12-05T06:45:34Z",
+      "updated_at": "2026-12-06T07:54:46Z",
       "rank": 8
     },
     {
@@ -242,9 +242,9 @@
       "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
       "full_description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
       "language": "COBOL",
-      "stars": 217,
+      "stars": 223,
       "stars_gained": 0,
-      "forks": 7,
+      "forks": 9,
       "topics": [
         "ai",
         "ai-first",
@@ -264,8 +264,34 @@
         "web-framework"
       ],
       "created_at": "2026-12-02T18:35:13Z",
-      "updated_at": "2026-12-05T05:43:27Z",
+      "updated_at": "2026-12-06T05:12:39Z",
       "rank": 9
+    },
+    {
+      "name": "ForceCarpenterHearth/freellmapi-hub",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "full_description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "language": "",
+      "stars": 213,
+      "stars_gained": 0,
+      "forks": 155,
+      "topics": [
+        "ai-gateway",
+        "api-gateway",
+        "fork",
+        "free-llm",
+        "llm",
+        "llm-proxy",
+        "openai-api",
+        "openai-compatible",
+        "proxy",
+        "self-hosted",
+        "typescript"
+      ],
+      "created_at": "2026-12-04T00:15:51Z",
+      "updated_at": "2026-12-05T12:02:47Z",
+      "rank": 10
     },
     {
       "name": "PrivateInverter/ComfyUI",
@@ -300,32 +326,6 @@
       ],
       "created_at": "2026-12-02T21:56:28Z",
       "updated_at": "2026-12-05T05:53:41Z",
-      "rank": 10
-    },
-    {
-      "name": "ForceCarpenterHearth/freellmapi-hub",
-      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
-      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "full_description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "language": "",
-      "stars": 212,
-      "stars_gained": 0,
-      "forks": 155,
-      "topics": [
-        "ai-gateway",
-        "api-gateway",
-        "fork",
-        "free-llm",
-        "llm",
-        "llm-proxy",
-        "openai-api",
-        "openai-compatible",
-        "proxy",
-        "self-hosted",
-        "typescript"
-      ],
-      "created_at": "2026-12-04T00:15:51Z",
-      "updated_at": "2026-12-05T05:53:43Z",
       "rank": 11
     },
     {
@@ -364,37 +364,12 @@
       "rank": 12
     },
     {
-      "name": "Oathbreaker-AI/oathburn",
-      "url": "https://github.com/Oathbreaker-AI/oathburn",
-      "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "full_description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "language": "Python",
-      "stars": 210,
-      "stars_gained": 0,
-      "forks": 64,
-      "topics": [
-        "abliterated",
-        "abliterated-llm",
-        "abliterated-models",
-        "abliteration",
-        "heretic",
-        "llm",
-        "llm-abliteration",
-        "refusal-removal",
-        "uncensored",
-        "uncensored-llm"
-      ],
-      "created_at": "2026-11-28T22:02:02Z",
-      "updated_at": "2026-12-05T05:55:47Z",
-      "rank": 13
-    },
-    {
       "name": "scarletdonorhovel/kiri-agent-extended",
       "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
       "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
       "full_description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
       "language": "",
-      "stars": 209,
+      "stars": 210,
       "stars_gained": 0,
       "forks": 154,
       "topics": [
@@ -408,8 +383,8 @@
         "tui"
       ],
       "created_at": "2026-12-04T00:15:53Z",
-      "updated_at": "2026-12-05T05:53:43Z",
-      "rank": 14
+      "updated_at": "2026-12-05T19:08:39Z",
+      "rank": 13
     },
     {
       "name": "zellige-ai/basinkv",
@@ -417,7 +392,7 @@
       "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
       "full_description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
       "language": "Python",
-      "stars": 199,
+      "stars": 209,
       "stars_gained": 0,
       "forks": 16,
       "topics": [
@@ -435,8 +410,8 @@
         "vllm"
       ],
       "created_at": "2026-12-01T00:32:11Z",
-      "updated_at": "2026-12-05T08:08:56Z",
-      "rank": 15
+      "updated_at": "2026-12-06T07:17:43Z",
+      "rank": 14
     },
     {
       "name": "Oiltheexemplify/ai-crypto-signals",
@@ -444,7 +419,7 @@
       "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
       "full_description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
       "language": "",
-      "stars": 178,
+      "stars": 180,
       "stars_gained": 0,
       "forks": 87,
       "topics": [
@@ -459,8 +434,8 @@
         "windows"
       ],
       "created_at": "2026-12-05T05:53:18Z",
-      "updated_at": "2026-12-05T07:20:53Z",
-      "rank": 16
+      "updated_at": "2026-12-05T12:36:19Z",
+      "rank": 15
     },
     {
       "name": "Onyxoacolander/ai-image-upscaler",
@@ -468,7 +443,7 @@
       "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
       "full_description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
       "language": "",
-      "stars": 178,
+      "stars": 179,
       "stars_gained": 0,
       "forks": 87,
       "topics": [
@@ -482,7 +457,29 @@
         "windows"
       ],
       "created_at": "2026-12-05T05:53:18Z",
-      "updated_at": "2026-12-05T07:21:03Z",
+      "updated_at": "2026-12-05T22:46:58Z",
+      "rank": 16
+    },
+    {
+      "name": "NandhaKishorM/sthiti",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+      "full_description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+      "language": "Python",
+      "stars": 159,
+      "stars_gained": 0,
+      "forks": 19,
+      "topics": [
+        "ai-safety",
+        "continual-learning",
+        "interpretability",
+        "knowledge-editing",
+        "llm",
+        "machine-learning",
+        "python-package"
+      ],
+      "created_at": "2026-12-02T07:32:31Z",
+      "updated_at": "2026-12-06T07:06:32Z",
       "rank": 17
     },
     {
@@ -491,7 +488,7 @@
       "description": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
       "full_description": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
       "language": "",
-      "stars": 140,
+      "stars": 141,
       "stars_gained": 0,
       "forks": 2,
       "topics": [
@@ -506,53 +503,90 @@
         "mcp"
       ],
       "created_at": "2026-12-01T13:21:10Z",
-      "updated_at": "2026-12-04T07:10:30Z",
+      "updated_at": "2026-12-05T22:41:33Z",
       "rank": 18
     },
     {
-      "name": "NandhaKishorM/sthiti",
-      "url": "https://github.com/NandhaKishorM/sthiti",
-      "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
-      "full_description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
-      "language": "Python",
-      "stars": 133,
+      "name": "ethanplusai/designtaste",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "full_description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "language": "JavaScript",
+      "stars": 137,
       "stars_gained": 0,
-      "forks": 17,
+      "forks": 16,
       "topics": [
-        "ai-safety",
-        "continual-learning",
-        "interpretability",
-        "knowledge-editing",
-        "llm",
-        "machine-learning",
-        "python-package"
+        "ai-agents",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "curated-list",
+        "cursor",
+        "design-gallery",
+        "design-inspiration",
+        "design-systems",
+        "design-taste",
+        "frontend",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "moodboard",
+        "open-source",
+        "ui-design",
+        "web-design"
       ],
-      "created_at": "2026-12-02T07:32:31Z",
-      "updated_at": "2026-12-05T04:28:14Z",
+      "created_at": "2026-12-03T08:39:35Z",
+      "updated_at": "2026-12-06T07:46:30Z",
       "rank": 19
     },
     {
-      "name": "nmjfry/active-vision-transformers",
-      "url": "https://github.com/nmjfry/active-vision-transformers",
-      "description": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
-      "full_description": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
+      "name": "criptogus/juridico-open",
+      "url": "https://github.com/criptogus/juridico-open",
+      "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+      "full_description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
       "language": "Python",
-      "stars": 122,
+      "stars": 124,
       "stars_gained": 0,
-      "forks": 7,
+      "forks": 17,
       "topics": [
-        "active-vision",
-        "computer-vision",
-        "dinov3",
-        "edge-ai",
-        "foveation",
-        "pytorch",
-        "video-understanding",
-        "vision-transformer"
+        "agent-skills",
+        "ai-agents",
+        "brazilian-law",
+        "legal-tech",
+        "mcp",
+        "python",
+        "sqlite-fts5"
       ],
-      "created_at": "2026-11-28T14:36:15Z",
-      "updated_at": "2026-12-05T01:23:50Z",
+      "created_at": "2026-12-01T09:14:52Z",
+      "updated_at": "2026-12-06T00:25:42Z",
       "rank": 20
+    },
+    {
+      "name": "ammarkassabli/ai-site-cloner",
+      "url": "https://github.com/ammarkassabli/ai-site-cloner",
+      "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+      "full_description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+      "language": "HTML",
+      "stars": 121,
+      "stars_gained": 0,
+      "forks": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "cursor",
+        "nextjs",
+        "pixel-perfect",
+        "playwright",
+        "screenshot-to-code",
+        "tailwindcss",
+        "web-cloning",
+        "website-cloner"
+      ],
+      "created_at": "2026-11-30T18:37:41Z",
+      "updated_at": "2026-12-05T18:19:20Z",
+      "rank": 21
     },
     {
       "name": "202650311-netizen/deepseek-chat-client",
@@ -584,28 +618,6 @@
       ],
       "created_at": "2026-11-30T18:45:23Z",
       "updated_at": "2026-12-05T00:16:06Z",
-      "rank": 21
-    },
-    {
-      "name": "criptogus/juridico-open",
-      "url": "https://github.com/criptogus/juridico-open",
-      "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
-      "full_description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
-      "language": "Python",
-      "stars": 120,
-      "stars_gained": 0,
-      "forks": 15,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "brazilian-law",
-        "legal-tech",
-        "mcp",
-        "python",
-        "sqlite-fts5"
-      ],
-      "created_at": "2026-12-01T09:14:52Z",
-      "updated_at": "2026-12-05T02:47:18Z",
       "rank": 22
     },
     {
@@ -642,30 +654,37 @@
       "rank": 23
     },
     {
-      "name": "ammarkassabli/ai-site-cloner",
-      "url": "https://github.com/ammarkassabli/ai-site-cloner",
-      "description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-      "full_description": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+      "name": "B3D-Makers/openfang-auto-clip",
+      "url": "https://github.com/B3D-Makers/openfang-auto-clip",
+      "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+      "full_description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
       "language": "HTML",
       "stars": 120,
       "stars_gained": 0,
       "forks": 0,
       "topics": [
         "ai",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "cursor",
-        "nextjs",
-        "pixel-perfect",
-        "playwright",
-        "screenshot-to-code",
-        "tailwindcss",
-        "web-cloning",
-        "website-cloner"
+        "ai-video",
+        "automated-video-editing",
+        "automation",
+        "clips",
+        "content-creation",
+        "copyright-safe",
+        "instagram-reels",
+        "media-pipeline",
+        "openfang",
+        "python",
+        "shorts",
+        "tiktok",
+        "video",
+        "video-editing",
+        "video-processing",
+        "video-tools",
+        "viral-content",
+        "youtube-shorts"
       ],
-      "created_at": "2026-11-30T18:37:41Z",
-      "updated_at": "2026-12-05T00:17:26Z",
+      "created_at": "2026-11-30T18:56:02Z",
+      "updated_at": "2026-12-05T16:34:08Z",
       "rank": 24
     },
     {
@@ -701,37 +720,33 @@
       "rank": 25
     },
     {
-      "name": "B3D-Makers/openfang-auto-clip",
-      "url": "https://github.com/B3D-Makers/openfang-auto-clip",
-      "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
-      "full_description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
-      "language": "HTML",
+      "name": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "full_description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "language": "Rust",
       "stars": 119,
       "stars_gained": 0,
-      "forks": 0,
+      "forks": 3,
       "topics": [
-        "ai",
-        "ai-video",
-        "automated-video-editing",
-        "automation",
-        "clips",
-        "content-creation",
-        "copyright-safe",
-        "instagram-reels",
-        "media-pipeline",
-        "openfang",
-        "python",
-        "shorts",
-        "tiktok",
-        "video",
-        "video-editing",
-        "video-processing",
-        "video-tools",
-        "viral-content",
-        "youtube-shorts"
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
       ],
-      "created_at": "2026-11-30T18:56:02Z",
-      "updated_at": "2026-12-05T00:19:20Z",
+      "created_at": "2026-12-03T19:33:16Z",
+      "updated_at": "2026-12-06T06:45:31Z",
       "rank": 26
     },
     {
@@ -768,6 +783,26 @@
       "rank": 27
     },
     {
+      "name": "kuraneko1/gemini-desktop-commander-mcp",
+      "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+      "description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+      "full_description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+      "language": "Python",
+      "stars": 103,
+      "stars_gained": 0,
+      "forks": 9,
+      "topics": [
+        "desktop-commander",
+        "gemini",
+        "mcp",
+        "oauth2",
+        "tailscale"
+      ],
+      "created_at": "2026-12-05T00:51:42Z",
+      "updated_at": "2026-12-06T07:52:03Z",
+      "rank": 28
+    },
+    {
       "name": "gracelungu/cosprite",
       "url": "https://github.com/gracelungu/cosprite",
       "description": "Cooperative sprite making with AI",
@@ -775,7 +810,7 @@
       "language": "TypeScript",
       "stars": 103,
       "stars_gained": 0,
-      "forks": 14,
+      "forks": 16,
       "topics": [
         "ai",
         "claude-code",
@@ -785,36 +820,6 @@
       ],
       "created_at": "2026-11-29T15:39:57Z",
       "updated_at": "2026-12-05T08:01:39Z",
-      "rank": 28
-    },
-    {
-      "name": "EL4CTEO/rust-blender-mcp",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "full_description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "language": "Rust",
-      "stars": 94,
-      "stars_gained": 0,
-      "forks": 2,
-      "topics": [
-        "3d",
-        "3d-modeling",
-        "ai-agents",
-        "blender",
-        "blender-addon",
-        "claude",
-        "claude-code",
-        "gamedev",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "pyo3",
-        "rendering",
-        "rust"
-      ],
-      "created_at": "2026-12-03T19:33:16Z",
-      "updated_at": "2026-12-05T07:24:13Z",
       "rank": 29
     },
     {
@@ -823,9 +828,9 @@
       "description": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
       "full_description": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
       "language": "Python",
-      "stars": 92,
+      "stars": 93,
       "stars_gained": 0,
-      "forks": 22,
+      "forks": 26,
       "topics": [
         "aeo",
         "agent-skills",
@@ -849,7 +854,7 @@
         "seo"
       ],
       "created_at": "2026-11-29T16:43:45Z",
-      "updated_at": "2026-12-05T01:23:46Z",
+      "updated_at": "2026-12-06T05:11:25Z",
       "rank": 30
     }
   ]
