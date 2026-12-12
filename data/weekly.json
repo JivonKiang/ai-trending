@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:32:07.863053+00:00",
+  "updated": "2026-12-12T14:58:20.600611+00:00",
   "period": "weekly",
   "label": "本周",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "full_description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 6140,
+      "stars": 6413,
       "stars_gained": 0,
-      "forks": 570,
+      "forks": 599,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -26,7 +26,7 @@
         "rl-environment"
       ],
       "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-11T15:31:37Z",
+      "updated_at": "2026-12-12T14:57:16Z",
       "rank": 1
     },
     {
@@ -35,9 +35,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "full_description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 3861,
+      "stars": 5525,
       "stars_gained": 0,
-      "forks": 374,
+      "forks": 559,
       "topics": [
         "abliterated",
         "cli",
@@ -54,7 +54,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-11T15:31:56Z",
+      "updated_at": "2026-12-12T14:58:18Z",
       "rank": 2
     },
     {
@@ -63,9 +63,9 @@
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "full_description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "language": "",
-      "stars": 1434,
+      "stars": 1435,
       "stars_gained": 0,
-      "forks": 21,
+      "forks": 22,
       "topics": [
         "3d-modeling",
         "ai-3d",
@@ -88,52 +88,8 @@
         "windows"
       ],
       "created_at": "2026-12-07T01:16:07Z",
-      "updated_at": "2026-12-11T15:12:53Z",
+      "updated_at": "2026-12-12T04:23:17Z",
       "rank": 3
-    },
-    {
-      "name": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "full_description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "language": "Python",
-      "stars": 940,
-      "stars_gained": 0,
-      "forks": 55,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ],
-      "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-11T15:16:16Z",
-      "rank": 4
-    },
-    {
-      "name": "aporiafox/AI-Xue",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "full_description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "language": "Typst",
-      "stars": 829,
-      "stars_gained": 0,
-      "forks": 105,
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm",
-        "textbook",
-        "typst"
-      ],
-      "created_at": "2026-12-04T04:57:01Z",
-      "updated_at": "2026-12-11T15:25:03Z",
-      "rank": 5
     },
     {
       "name": "erkamyaman/sleepytoken",
@@ -141,9 +97,9 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "full_description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stars": 799,
+      "stars": 1020,
       "stars_gained": 0,
-      "forks": 72,
+      "forks": 92,
       "topics": [
         "ai",
         "ai-agents",
@@ -161,8 +117,32 @@
         "tokens"
       ],
       "created_at": "2026-12-08T11:07:44Z",
-      "updated_at": "2026-12-11T15:02:16Z",
-      "rank": 6
+      "updated_at": "2026-12-12T14:53:29Z",
+      "rank": 4
+    },
+    {
+      "name": "DominikScholz/walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "full_description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "language": "TypeScript",
+      "stars": 739,
+      "stars_gained": 0,
+      "forks": 62,
+      "topics": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music",
+        "rust",
+        "typescript",
+        "wasm",
+        "web-audio"
+      ],
+      "created_at": "2026-12-07T22:52:50Z",
+      "updated_at": "2026-12-12T14:26:15Z",
+      "rank": 5
     },
     {
       "name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -170,7 +150,7 @@
       "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "full_description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "language": "",
-      "stars": 715,
+      "stars": 716,
       "stars_gained": 0,
       "forks": 8,
       "topics": [
@@ -195,32 +175,39 @@
         "windows"
       ],
       "created_at": "2026-12-07T11:16:52Z",
-      "updated_at": "2026-12-11T03:55:30Z",
-      "rank": 7
+      "updated_at": "2026-12-12T11:16:50Z",
+      "rank": 6
     },
     {
-      "name": "DominikScholz/walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "full_description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "language": "TypeScript",
-      "stars": 705,
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "full_description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "stars": 658,
       "stars_gained": 0,
-      "forks": 58,
+      "forks": 71,
       "topics": [
-        "ai",
-        "audio",
-        "game-audio",
-        "live-coding",
-        "music",
-        "rust",
-        "typescript",
-        "wasm",
-        "web-audio"
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
       ],
-      "created_at": "2026-12-07T22:52:50Z",
-      "updated_at": "2026-12-11T14:04:47Z",
-      "rank": 8
+      "created_at": "2026-12-11T21:31:11Z",
+      "updated_at": "2026-12-12T14:56:09Z",
+      "rank": 7
     },
     {
       "name": "mingzi206-gh/GemBridge",
@@ -228,9 +215,9 @@
       "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
       "full_description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
       "language": "Python",
-      "stars": 380,
+      "stars": 440,
       "stars_gained": 0,
-      "forks": 45,
+      "forks": 48,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -243,8 +230,8 @@
         "tailscale-funnel"
       ],
       "created_at": "2026-12-06T10:15:39Z",
-      "updated_at": "2026-12-11T14:29:07Z",
-      "rank": 9
+      "updated_at": "2026-12-12T14:58:00Z",
+      "rank": 8
     },
     {
       "name": "d3xvn/pawn",
@@ -252,7 +239,7 @@
       "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
       "full_description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
       "language": "Python",
-      "stars": 362,
+      "stars": 366,
       "stars_gained": 0,
       "forks": 37,
       "topics": [
@@ -263,8 +250,8 @@
         "transformers"
       ],
       "created_at": "2026-12-06T10:39:07Z",
-      "updated_at": "2026-12-11T12:55:41Z",
-      "rank": 10
+      "updated_at": "2026-12-12T14:40:07Z",
+      "rank": 9
     },
     {
       "name": "borealisalastor-byte/ai-vision-lab",
@@ -272,9 +259,9 @@
       "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
       "full_description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
       "language": "Python",
-      "stars": 319,
+      "stars": 323,
       "stars_gained": 0,
-      "forks": 1,
+      "forks": 2,
       "topics": [
         "browser-demo",
         "computer-vision",
@@ -288,67 +275,8 @@
         "yolo-world"
       ],
       "created_at": "2026-12-06T09:33:49Z",
-      "updated_at": "2026-12-11T14:59:55Z",
-      "rank": 11
-    },
-    {
-      "name": "chengqing198-lang/paper-ai-detector",
-      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
-      "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
-      "full_description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
-      "language": "Python",
-      "stars": 281,
-      "stars_gained": 0,
-      "forks": 26,
-      "topics": [
-        "1d-cnn",
-        "academic-publishing",
-        "ai-detection",
-        "conformal-prediction",
-        "mcp-server",
-        "meta-research",
-        "nlp",
-        "pytorch",
-        "scientific-writing",
-        "stylometry",
-        "wavelet-transform"
-      ],
-      "created_at": "2026-12-07T11:12:36Z",
-      "updated_at": "2026-12-11T13:18:21Z",
-      "rank": 12
-    },
-    {
-      "name": "synvia-corp/Open-Higgsfield",
-      "url": "https://github.com/synvia-corp/Open-Higgsfield",
-      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
-      "full_description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
-      "language": "JavaScript",
-      "stars": 265,
-      "stars_gained": 0,
-      "forks": 59,
-      "topics": [
-        "ai-agent",
-        "ai-video",
-        "fastapi",
-        "flux",
-        "generative-ai",
-        "higgsfield",
-        "higgsfield-alternative",
-        "image-generation",
-        "kling",
-        "mcp",
-        "open-higgsfield",
-        "open-source",
-        "seedance",
-        "self-hosted",
-        "text-to-image",
-        "text-to-video",
-        "video-generation",
-        "wan"
-      ],
-      "created_at": "2026-12-04T00:36:38Z",
-      "updated_at": "2026-12-11T15:14:29Z",
-      "rank": 13
+      "updated_at": "2026-12-12T14:55:52Z",
+      "rank": 10
     },
     {
       "name": "ThinkOffApp/tensorfold-iphone",
@@ -356,9 +284,9 @@
       "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
       "full_description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
       "language": "Swift",
-      "stars": 223,
+      "stars": 320,
       "stars_gained": 0,
-      "forks": 26,
+      "forks": 41,
       "topics": [
         "apple-silicon",
         "ios",
@@ -375,33 +303,122 @@
         "tensorfold"
       ],
       "created_at": "2026-12-08T14:10:39Z",
-      "updated_at": "2026-12-11T15:29:37Z",
+      "updated_at": "2026-12-12T14:55:14Z",
+      "rank": 11
+    },
+    {
+      "name": "chengqing198-lang/paper-ai-detector",
+      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+      "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
+      "full_description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific AI-risk detector, paragraph-adaptive Haar localizer & 15-ch IG",
+      "language": "Python",
+      "stars": 282,
+      "stars_gained": 0,
+      "forks": 26,
+      "topics": [
+        "1d-cnn",
+        "academic-publishing",
+        "ai-detection",
+        "conformal-prediction",
+        "mcp-server",
+        "meta-research",
+        "nlp",
+        "pytorch",
+        "scientific-writing",
+        "stylometry",
+        "wavelet-transform"
+      ],
+      "created_at": "2026-12-07T11:12:36Z",
+      "updated_at": "2026-12-11T19:38:18Z",
+      "rank": 12
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "full_description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python",
+      "stars": 264,
+      "stars_gained": 0,
+      "forks": 35,
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
+      ],
+      "created_at": "2026-12-12T03:51:51Z",
+      "updated_at": "2026-12-12T14:51:09Z",
+      "rank": 13
+    },
+    {
+      "name": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "full_description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars": 259,
+      "stars_gained": 0,
+      "forks": 32,
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "multimodal",
+        "ontology",
+        "rag",
+        "rust",
+        "yuniverse"
+      ],
+      "created_at": "2026-12-06T03:33:08Z",
+      "updated_at": "2026-12-12T14:56:54Z",
       "rank": 14
     },
     {
-      "name": "ForceCarpenterHearth/freellmapi-hub",
-      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
-      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "full_description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "full_description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
       "language": "",
-      "stars": 210,
+      "stars": 223,
       "stars_gained": 0,
-      "forks": 151,
+      "forks": 50,
       "topics": [
-        "ai-gateway",
-        "api-gateway",
-        "fork",
-        "free-llm",
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
         "llm",
-        "llm-proxy",
-        "openai-api",
-        "openai-compatible",
-        "proxy",
-        "self-hosted",
-        "typescript"
+        "llm-inference",
+        "local-ai",
+        "local-first",
+        "local-first-ai",
+        "local-llms",
+        "mistral-ai",
+        "offline-ai",
+        "open-source",
+        "portable-ai"
       ],
-      "created_at": "2026-12-04T00:15:51Z",
-      "updated_at": "2026-12-11T02:08:13Z",
+      "created_at": "2026-12-11T19:20:08Z",
+      "updated_at": "2026-12-11T21:45:30Z",
       "rank": 15
     },
     {
@@ -412,7 +429,7 @@
       "language": "Python",
       "stars": 202,
       "stars_gained": 0,
-      "forks": 17,
+      "forks": 18,
       "topics": [
         "desktop-commander",
         "gemini",
@@ -421,30 +438,29 @@
         "tailscale"
       ],
       "created_at": "2026-12-05T00:51:42Z",
-      "updated_at": "2026-12-11T15:17:54Z",
+      "updated_at": "2026-12-12T05:06:55Z",
       "rank": 16
     },
     {
-      "name": "scarletdonorhovel/kiri-agent-extended",
-      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
-      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "full_description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "language": "",
-      "stars": 199,
+      "name": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "full_description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "language": "Rust",
+      "stars": 200,
       "stars_gained": 0,
-      "forks": 149,
+      "forks": 1,
       "topics": [
-        "ai-agent",
-        "cli",
-        "coding-agent",
-        "fork",
-        "llm",
-        "rust",
-        "terminal",
-        "tui"
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "tauri"
       ],
-      "created_at": "2026-12-04T00:15:53Z",
-      "updated_at": "2026-12-10T18:06:14Z",
+      "created_at": "2026-12-08T13:59:03Z",
+      "updated_at": "2026-12-12T14:41:48Z",
       "rank": 17
     },
     {
@@ -453,7 +469,7 @@
       "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
       "full_description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
       "language": "Python",
-      "stars": 174,
+      "stars": 176,
       "stars_gained": 0,
       "forks": 16,
       "topics": [
@@ -470,8 +486,31 @@
         "roleplay"
       ],
       "created_at": "2026-12-06T09:39:11Z",
-      "updated_at": "2026-12-11T14:58:31Z",
+      "updated_at": "2026-12-12T09:02:24Z",
       "rank": 18
+    },
+    {
+      "name": "Onyxoacolander/ai-image-upscaler",
+      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+      "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+      "full_description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+      "language": "",
+      "stars": 172,
+      "stars_gained": 0,
+      "forks": 87,
+      "topics": [
+        "ai",
+        "desktop",
+        "image-processing",
+        "image-upscaler",
+        "onnx",
+        "super-resolution",
+        "upscale",
+        "windows"
+      ],
+      "created_at": "2026-12-05T05:53:18Z",
+      "updated_at": "2026-12-11T16:59:55Z",
+      "rank": 19
     },
     {
       "name": "Oiltheexemplify/ai-crypto-signals",
@@ -495,52 +534,7 @@
       ],
       "created_at": "2026-12-05T05:53:18Z",
       "updated_at": "2026-12-10T09:49:46Z",
-      "rank": 19
-    },
-    {
-      "name": "Onyxoacolander/ai-image-upscaler",
-      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-      "description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
-      "full_description": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
-      "language": "",
-      "stars": 171,
-      "stars_gained": 0,
-      "forks": 87,
-      "topics": [
-        "ai",
-        "desktop",
-        "image-processing",
-        "image-upscaler",
-        "onnx",
-        "super-resolution",
-        "upscale",
-        "windows"
-      ],
-      "created_at": "2026-12-05T05:53:18Z",
-      "updated_at": "2026-12-10T09:49:46Z",
       "rank": 20
-    },
-    {
-      "name": "bubugx/lumo",
-      "url": "https://github.com/bubugx/lumo",
-      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "full_description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "language": "Rust",
-      "stars": 170,
-      "stars_gained": 0,
-      "forks": 0,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "desktop-app",
-        "local-first",
-        "mcp",
-        "tauri"
-      ],
-      "created_at": "2026-12-08T13:59:03Z",
-      "updated_at": "2026-12-11T15:08:07Z",
-      "rank": 21
     },
     {
       "name": "dyfcalid/code-any-shape",
@@ -548,9 +542,9 @@
       "description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
       "full_description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
       "language": "Python",
-      "stars": 145,
+      "stars": 164,
       "stars_gained": 0,
-      "forks": 5,
+      "forks": 7,
       "topics": [
         "3d",
         "3d-generation",
@@ -566,8 +560,8 @@
         "vision-language-model"
       ],
       "created_at": "2026-12-07T22:38:14Z",
-      "updated_at": "2026-12-11T15:28:36Z",
-      "rank": 22
+      "updated_at": "2026-12-12T13:43:34Z",
+      "rank": 21
     },
     {
       "name": "yoorrard/hangeul-gosu",
@@ -575,9 +569,9 @@
       "description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
       "full_description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
       "language": "Python",
-      "stars": 135,
+      "stars": 154,
       "stars_gained": 0,
-      "forks": 23,
+      "forks": 27,
       "topics": [
         "claude",
         "claude-skills",
@@ -592,7 +586,31 @@
         "skills"
       ],
       "created_at": "2026-12-06T13:43:54Z",
-      "updated_at": "2026-12-11T12:19:25Z",
+      "updated_at": "2026-12-12T14:26:59Z",
+      "rank": 22
+    },
+    {
+      "name": "MassLab-SII/WorldAAKit",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+      "full_description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+      "language": "Python",
+      "stars": 154,
+      "stars_gained": 0,
+      "forks": 12,
+      "topics": [
+        "ai",
+        "benchmark",
+        "embodied-ai",
+        "evaluation",
+        "evaluation-framework",
+        "robotics",
+        "video-generation",
+        "vision-language-model",
+        "world-model"
+      ],
+      "created_at": "2026-12-08T05:36:00Z",
+      "updated_at": "2026-12-12T14:40:09Z",
       "rank": 23
     },
     {
@@ -601,7 +619,7 @@
       "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
       "full_description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
       "language": "Python",
-      "stars": 135,
+      "stars": 142,
       "stars_gained": 0,
       "forks": 19,
       "topics": [
@@ -627,65 +645,29 @@
         "uv"
       ],
       "created_at": "2026-12-06T17:03:52Z",
-      "updated_at": "2026-12-11T14:00:46Z",
+      "updated_at": "2026-12-12T13:56:22Z",
       "rank": 24
     },
     {
-      "name": "sahenjp/mekiki",
-      "url": "https://github.com/sahenjp/mekiki",
-      "description": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
-      "full_description": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
-      "language": "Rust",
-      "stars": 133,
-      "stars_gained": 0,
-      "forks": 4,
-      "topics": [
-        "agent-skills",
-        "github",
-        "mcp",
-        "oss",
-        "rust",
-        "security",
-        "slopsquatting"
-      ],
-      "created_at": "2026-12-04T17:18:46Z",
-      "updated_at": "2026-12-11T03:53:12Z",
-      "rank": 25
-    },
-    {
-      "name": "pddamq/ReelFlow",
-      "url": "https://github.com/pddamq/ReelFlow",
-      "description": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
-      "full_description": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
+      "name": "51bodila/jailbreak-ai",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "full_description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
       "language": "Python",
-      "stars": 128,
+      "stars": 141,
       "stars_gained": 0,
-      "forks": 2,
+      "forks": 29,
       "topics": [
-        "ai-agent",
-        "ai-video",
-        "bilibili",
-        "douyin",
-        "douyin-cli",
-        "douyin-open-cli",
-        "douyin-publish",
-        "fastapi",
-        "ffmpeg",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "self-hosted",
-        "short-video",
-        "tiktok",
-        "video-clipper",
-        "video-editing",
-        "vue3",
-        "whisper",
-        "xiaohongshu"
+        "abliteration",
+        "gguf",
+        "heretic",
+        "llm",
+        "mlx",
+        "ollama"
       ],
-      "created_at": "2026-12-04T02:52:50Z",
-      "updated_at": "2026-12-10T10:48:38Z",
-      "rank": 26
+      "created_at": "2026-12-10T20:59:15Z",
+      "updated_at": "2026-12-12T14:55:12Z",
+      "rank": 25
     },
     {
       "name": "AIFansX/Antigravity-Chrome",
@@ -693,9 +675,9 @@
       "description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
       "full_description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
       "language": "JavaScript",
-      "stars": 124,
+      "stars": 127,
       "stars_gained": 0,
-      "forks": 1,
+      "forks": 2,
       "topics": [
         "antigravity",
         "browser-automation",
@@ -715,8 +697,8 @@
         "zero-dependencies"
       ],
       "created_at": "2026-12-08T10:20:32Z",
-      "updated_at": "2026-12-11T13:51:03Z",
-      "rank": 27
+      "updated_at": "2026-12-12T07:34:18Z",
+      "rank": 26
     },
     {
       "name": "savefimvasil/segsmith",
@@ -724,7 +706,7 @@
       "description": "Label thousands of photos locally with text prompts — SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cloud.",
       "full_description": "Label thousands of photos locally with text prompts — SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cloud.",
       "language": "Python",
-      "stars": 123,
+      "stars": 125,
       "stars_gained": 0,
       "forks": 0,
       "topics": [
@@ -742,7 +724,42 @@
         "yolo"
       ],
       "created_at": "2026-12-08T00:10:55Z",
-      "updated_at": "2026-12-10T06:50:36Z",
+      "updated_at": "2026-12-12T14:16:35Z",
+      "rank": 27
+    },
+    {
+      "name": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "full_description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "language": "TypeScript",
+      "stars": 123,
+      "stars_gained": 0,
+      "forks": 2,
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "llm-memory",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "token-optimization",
+        "versioning"
+      ],
+      "created_at": "2026-12-07T09:34:39Z",
+      "updated_at": "2026-12-12T14:25:27Z",
       "rank": 28
     },
     {
@@ -781,38 +798,30 @@
       "rank": 29
     },
     {
-      "name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-      "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-      "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
-      "full_description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
-      "language": "",
-      "stars": 117,
+      "name": "ThinkOffApp/tensorfold-android",
+      "url": "https://github.com/ThinkOffApp/tensorfold-android",
+      "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+      "full_description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+      "language": "Java",
+      "stars": 119,
       "stars_gained": 0,
-      "forks": 0,
+      "forks": 6,
       "topics": [
-        "ai",
-        "chatgpt",
-        "custom-gpt",
-        "data-extraction",
-        "docker",
-        "documentation",
-        "express",
-        "generative-ai",
-        "gpt-crawler",
-        "json",
-        "knowledge-base",
-        "large-language-models",
+        "adreno",
+        "android",
         "llm",
-        "nodejs",
-        "openai",
-        "swagger",
-        "typescript",
-        "web-crawler",
-        "web-scraping",
-        "website-crawling"
+        "local-llm",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "snapdragon",
+        "tensorfold",
+        "vulkan"
       ],
-      "created_at": "2026-12-09T13:15:11Z",
-      "updated_at": "2026-12-10T07:59:51Z",
+      "created_at": "2026-12-08T08:49:38Z",
+      "updated_at": "2026-12-12T11:57:03Z",
       "rank": 30
     }
   ]
