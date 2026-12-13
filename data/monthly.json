@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:58:21.380162+00:00",
+  "updated": "2026-12-13T13:42:34.778680+00:00",
   "period": "monthly",
   "label": "本月",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "full_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 18945,
+      "stars": 22193,
       "stars_gained": 0,
-      "forks": 1495,
+      "forks": 1725,
       "topics": [
         "3d",
         "3mf",
@@ -24,7 +24,7 @@
         "step"
       ],
       "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-12T14:58:15Z",
+      "updated_at": "2026-12-13T13:42:32Z",
       "rank": 1
     },
     {
@@ -33,9 +33,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "full_description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
-      "stars": 16290,
+      "stars": 16448,
       "stars_gained": 0,
-      "forks": 1383,
+      "forks": 1403,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -59,18 +59,18 @@
         "typescript"
       ],
       "created_at": "2026-11-16T12:10:36Z",
-      "updated_at": "2026-12-12T14:47:58Z",
+      "updated_at": "2026-12-13T13:35:53Z",
       "rank": 2
     },
     {
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
-      "full_description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "full_description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
-      "stars": 7328,
+      "stars": 7414,
       "stars_gained": 0,
-      "forks": 577,
+      "forks": 582,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -94,7 +94,7 @@
         "typescript"
       ],
       "created_at": "2026-11-21T14:40:27Z",
-      "updated_at": "2026-12-12T14:14:44Z",
+      "updated_at": "2026-12-13T13:18:41Z",
       "rank": 3
     },
     {
@@ -103,9 +103,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "full_description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "language": "Assembly",
-      "stars": 7096,
+      "stars": 7256,
       "stars_gained": 0,
-      "forks": 1046,
+      "forks": 1074,
       "topics": [
         "assembly",
         "avx2",
@@ -123,8 +123,33 @@
         "x86-64"
       ],
       "created_at": "2026-11-25T07:28:51Z",
-      "updated_at": "2026-12-12T14:45:11Z",
+      "updated_at": "2026-12-13T13:15:05Z",
       "rank": 4
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "full_description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 6846,
+      "stars_gained": 0,
+      "forks": 651,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-13T13:42:11Z",
+      "rank": 5
     },
     {
       "name": "nexu-io/opengame",
@@ -132,9 +157,9 @@
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "full_description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "language": "TypeScript",
-      "stars": 6760,
+      "stars": 6806,
       "stars_gained": 0,
-      "forks": 1014,
+      "forks": 1026,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -158,32 +183,7 @@
         "wechat-minigame"
       ],
       "created_at": "2026-11-25T10:35:45Z",
-      "updated_at": "2026-12-12T14:57:34Z",
-      "rank": 5
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "full_description": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "stars": 6413,
-      "stars_gained": 0,
-      "forks": 599,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-12T14:57:16Z",
+      "updated_at": "2026-12-13T13:29:09Z",
       "rank": 6
     },
     {
@@ -192,9 +192,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "full_description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 5525,
+      "stars": 6068,
       "stars_gained": 0,
-      "forks": 559,
+      "forks": 619,
       "topics": [
         "abliterated",
         "cli",
@@ -211,7 +211,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-12T14:58:18Z",
+      "updated_at": "2026-12-13T13:42:18Z",
       "rank": 7
     },
     {
@@ -220,9 +220,9 @@
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "full_description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "language": "TypeScript",
-      "stars": 5493,
+      "stars": 5547,
       "stars_gained": 0,
-      "forks": 270,
+      "forks": 272,
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -246,7 +246,7 @@
         "token-optimization"
       ],
       "created_at": "2026-11-19T04:58:46Z",
-      "updated_at": "2026-12-12T14:58:02Z",
+      "updated_at": "2026-12-13T13:37:16Z",
       "rank": 8
     },
     {
@@ -255,9 +255,9 @@
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "full_description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stars": 5453,
+      "stars": 5499,
       "stars_gained": 0,
-      "forks": 502,
+      "forks": 505,
       "topics": [
         "ccpa",
         "cli",
@@ -275,7 +275,7 @@
         "python"
       ],
       "created_at": "2026-11-26T17:53:07Z",
-      "updated_at": "2026-12-12T14:54:57Z",
+      "updated_at": "2026-12-13T13:31:44Z",
       "rank": 9
     },
     {
@@ -284,9 +284,9 @@
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "full_description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "language": "Python",
-      "stars": 4385,
+      "stars": 4435,
       "stars_gained": 0,
-      "forks": 514,
+      "forks": 517,
       "topics": [
         "accessibility-testing",
         "ai-agents",
@@ -310,7 +310,7 @@
         "ui-testing"
       ],
       "created_at": "2026-11-16T19:11:44Z",
-      "updated_at": "2026-12-12T14:57:54Z",
+      "updated_at": "2026-12-13T13:27:44Z",
       "rank": 10
     },
     {
@@ -319,9 +319,9 @@
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "full_description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "language": "Python",
-      "stars": 3364,
+      "stars": 3376,
       "stars_gained": 0,
-      "forks": 325,
+      "forks": 329,
       "topics": [
         "agent-skill",
         "benchmarking",
@@ -331,7 +331,7 @@
         "speculative-decoding"
       ],
       "created_at": "2026-11-16T18:40:04Z",
-      "updated_at": "2026-12-12T13:39:27Z",
+      "updated_at": "2026-12-13T12:55:28Z",
       "rank": 11
     },
     {
@@ -340,9 +340,9 @@
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "full_description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "language": "TypeScript",
-      "stars": 3312,
+      "stars": 3327,
       "stars_gained": 0,
-      "forks": 422,
+      "forks": 426,
       "topics": [
         "3d",
         "ai-companion",
@@ -366,7 +366,7 @@
         "windows"
       ],
       "created_at": "2026-11-21T15:49:31Z",
-      "updated_at": "2026-12-12T14:07:14Z",
+      "updated_at": "2026-12-13T13:41:24Z",
       "rank": 12
     },
     {
@@ -375,9 +375,9 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "full_description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "language": "Python",
-      "stars": 2944,
+      "stars": 2979,
       "stars_gained": 0,
-      "forks": 371,
+      "forks": 374,
       "topics": [
         "ai",
         "avx512",
@@ -401,31 +401,8 @@
         "ternary"
       ],
       "created_at": "2026-11-13T12:45:59Z",
-      "updated_at": "2026-12-12T14:44:01Z",
+      "updated_at": "2026-12-13T13:00:56Z",
       "rank": 13
-    },
-    {
-      "name": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "full_description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "language": "Rust",
-      "stars": 2401,
-      "stars_gained": 0,
-      "forks": 289,
-      "topics": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
-      ],
-      "created_at": "2026-11-26T17:28:47Z",
-      "updated_at": "2026-12-12T14:49:14Z",
-      "rank": 14
     },
     {
       "name": "mrnote-ai/MRNote",
@@ -433,9 +410,9 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "full_description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 2321,
+      "stars": 2652,
       "stars_gained": 0,
-      "forks": 232,
+      "forks": 248,
       "topics": [
         "ai",
         "app",
@@ -459,7 +436,30 @@
         "xlsx"
       ],
       "created_at": "2026-12-02T12:46:30Z",
-      "updated_at": "2026-12-12T14:58:05Z",
+      "updated_at": "2026-12-13T13:42:26Z",
+      "rank": 14
+    },
+    {
+      "name": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "full_description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "language": "Rust",
+      "stars": 2424,
+      "stars_gained": 0,
+      "forks": 291,
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "created_at": "2026-11-26T17:28:47Z",
+      "updated_at": "2026-12-13T12:51:14Z",
       "rank": 15
     },
     {
@@ -468,9 +468,9 @@
       "description": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
       "full_description": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
       "language": "Python",
-      "stars": 2310,
+      "stars": 2317,
       "stars_gained": 0,
-      "forks": 688,
+      "forks": 691,
       "topics": [
         "ai",
         "ai-video",
@@ -491,7 +491,7 @@
         "youtube-shorts"
       ],
       "created_at": "2026-11-14T07:38:20Z",
-      "updated_at": "2026-12-12T11:41:48Z",
+      "updated_at": "2026-12-13T12:31:33Z",
       "rank": 16
     },
     {
@@ -500,9 +500,9 @@
       "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
       "full_description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
       "language": "TypeScript",
-      "stars": 1519,
+      "stars": 1536,
       "stars_gained": 0,
-      "forks": 138,
+      "forks": 141,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -522,7 +522,7 @@
         "mcp-apps"
       ],
       "created_at": "2026-11-17T02:25:25Z",
-      "updated_at": "2026-12-12T14:51:06Z",
+      "updated_at": "2026-12-13T13:22:17Z",
       "rank": 17
     },
     {
@@ -531,9 +531,9 @@
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "full_description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "language": "Python",
-      "stars": 1480,
+      "stars": 1484,
       "stars_gained": 0,
-      "forks": 168,
+      "forks": 172,
       "topics": [
         "ai-key",
         "ai-port",
@@ -557,7 +557,7 @@
         "unraid"
       ],
       "created_at": "2026-12-01T19:40:17Z",
-      "updated_at": "2026-12-12T14:27:15Z",
+      "updated_at": "2026-12-13T12:13:53Z",
       "rank": 18
     },
     {
@@ -566,9 +566,9 @@
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "full_description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "language": "",
-      "stars": 1435,
+      "stars": 1439,
       "stars_gained": 0,
-      "forks": 22,
+      "forks": 24,
       "topics": [
         "3d-modeling",
         "ai-3d",
@@ -591,7 +591,7 @@
         "windows"
       ],
       "created_at": "2026-12-07T01:16:07Z",
-      "updated_at": "2026-12-12T04:23:17Z",
+      "updated_at": "2026-12-13T13:16:03Z",
       "rank": 19
     },
     {
@@ -600,9 +600,9 @@
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
       "full_description": "Blender MCP, in Rust. 20x faster tool calls.",
       "language": "Rust",
-      "stars": 1359,
+      "stars": 1406,
       "stars_gained": 0,
-      "forks": 100,
+      "forks": 104,
       "topics": [
         "3d",
         "3d-modeling",
@@ -621,7 +621,7 @@
         "rust"
       ],
       "created_at": "2026-12-03T19:33:16Z",
-      "updated_at": "2026-12-12T14:27:27Z",
+      "updated_at": "2026-12-13T13:36:13Z",
       "rank": 20
     },
     {
@@ -630,9 +630,9 @@
       "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
       "full_description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
       "language": "Python",
-      "stars": 1357,
+      "stars": 1364,
       "stars_gained": 0,
-      "forks": 84,
+      "forks": 85,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -648,7 +648,7 @@
         "ui-design"
       ],
       "created_at": "2026-11-14T09:48:23Z",
-      "updated_at": "2026-12-12T11:46:33Z",
+      "updated_at": "2026-12-13T08:45:35Z",
       "rank": 21
     },
     {
@@ -657,7 +657,7 @@
       "description": "A training engine for your local model, using your idle compute",
       "full_description": "A training engine for your local model, using your idle compute",
       "language": "Python",
-      "stars": 1317,
+      "stars": 1321,
       "stars_gained": 0,
       "forks": 114,
       "topics": [
@@ -670,8 +670,43 @@
         "mlx"
       ],
       "created_at": "2026-11-20T11:01:20Z",
-      "updated_at": "2026-12-12T11:03:52Z",
+      "updated_at": "2026-12-13T03:39:29Z",
       "rank": 22
+    },
+    {
+      "name": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "full_description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "language": "Rust",
+      "stars": 1153,
+      "stars_gained": 0,
+      "forks": 161,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp",
+        "osv",
+        "owasp",
+        "rea",
+        "rust",
+        "sast",
+        "secret-scanning",
+        "secrets",
+        "security",
+        "security-scanner",
+        "sql-injection",
+        "vulnerability",
+        "vulnerability-scanner",
+        "xss"
+      ],
+      "created_at": "2026-11-22T16:44:10Z",
+      "updated_at": "2026-12-13T13:20:58Z",
+      "rank": 23
     },
     {
       "name": "chanke17/KuroCat",
@@ -679,7 +714,7 @@
       "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
       "full_description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
       "language": "C++",
-      "stars": 1141,
+      "stars": 1144,
       "stars_gained": 0,
       "forks": 137,
       "topics": [
@@ -705,42 +740,7 @@
         "windows"
       ],
       "created_at": "2026-11-23T01:06:18Z",
-      "updated_at": "2026-12-12T13:22:11Z",
-      "rank": 23
-    },
-    {
-      "name": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-      "full_description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-      "language": "Rust",
-      "stars": 1139,
-      "stars_gained": 0,
-      "forks": 154,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "cursor",
-        "devsecops",
-        "mcp",
-        "osv",
-        "owasp",
-        "rea",
-        "rust",
-        "sast",
-        "secret-scanning",
-        "secrets",
-        "security",
-        "security-scanner",
-        "sql-injection",
-        "vulnerability",
-        "vulnerability-scanner",
-        "xss"
-      ],
-      "created_at": "2026-11-22T16:44:10Z",
-      "updated_at": "2026-12-12T13:48:30Z",
+      "updated_at": "2026-12-13T09:05:03Z",
       "rank": 24
     },
     {
@@ -749,9 +749,9 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "full_description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stars": 1020,
+      "stars": 1142,
       "stars_gained": 0,
-      "forks": 92,
+      "forks": 107,
       "topics": [
         "ai",
         "ai-agents",
@@ -769,8 +769,30 @@
         "tokens"
       ],
       "created_at": "2026-12-08T11:07:44Z",
-      "updated_at": "2026-12-12T14:53:29Z",
+      "updated_at": "2026-12-13T13:38:41Z",
       "rank": 25
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "full_description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "stars": 1037,
+      "stars_gained": 0,
+      "forks": 62,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "created_at": "2026-12-04T16:03:58Z",
+      "updated_at": "2026-12-13T12:09:26Z",
+      "rank": 26
     },
     {
       "name": "sherwinvishesh/clara",
@@ -778,9 +800,9 @@
       "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "full_description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "language": "TypeScript",
-      "stars": 1004,
+      "stars": 1005,
       "stars_gained": 0,
-      "forks": 166,
+      "forks": 165,
       "topics": [
         "agile",
         "ai-agents",
@@ -798,29 +820,7 @@
         "typescript"
       ],
       "created_at": "2026-11-26T23:46:06Z",
-      "updated_at": "2026-12-12T03:23:15Z",
-      "rank": 26
-    },
-    {
-      "name": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "full_description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "language": "Python",
-      "stars": 990,
-      "stars_gained": 0,
-      "forks": 58,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ],
-      "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-12T14:53:34Z",
+      "updated_at": "2026-12-13T13:19:24Z",
       "rank": 27
     },
     {
@@ -829,9 +829,9 @@
       "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
       "full_description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
       "language": "TypeScript",
-      "stars": 961,
+      "stars": 968,
       "stars_gained": 0,
-      "forks": 138,
+      "forks": 140,
       "topics": [
         "acp",
         "agent-client-protocol",
@@ -855,8 +855,39 @@
         "self-hosted"
       ],
       "created_at": "2026-11-21T06:54:24Z",
-      "updated_at": "2026-12-12T12:57:20Z",
+      "updated_at": "2026-12-13T09:42:32Z",
       "rank": 28
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "full_description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "stars": 957,
+      "stars_gained": 0,
+      "forks": 106,
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "created_at": "2026-12-11T21:31:11Z",
+      "updated_at": "2026-12-13T13:38:05Z",
+      "rank": 29
     },
     {
       "name": "aporiafox/AI-Xue",
@@ -864,9 +895,9 @@
       "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
       "full_description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
       "language": "Typst",
-      "stars": 862,
+      "stars": 898,
       "stars_gained": 0,
-      "forks": 108,
+      "forks": 110,
       "topics": [
         "ai",
         "chinese",
@@ -877,36 +908,7 @@
         "typst"
       ],
       "created_at": "2026-12-04T04:57:01Z",
-      "updated_at": "2026-12-12T14:51:05Z",
-      "rank": 29
-    },
-    {
-      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "full_description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "language": "Python",
-      "stars": 854,
-      "stars_gained": 0,
-      "forks": 153,
-      "topics": [
-        "biorxiv",
-        "biosignals",
-        "electrophysiology",
-        "godot",
-        "language-models",
-        "llm",
-        "llm-agents",
-        "microelectrode-arrays",
-        "neural-signals",
-        "organoid",
-        "preprint",
-        "reinforcement-learning",
-        "reproducible-research",
-        "survival-game"
-      ],
-      "created_at": "2026-11-24T02:39:01Z",
-      "updated_at": "2026-12-12T14:16:33Z",
+      "updated_at": "2026-12-13T13:38:53Z",
       "rank": 30
     }
   ]
