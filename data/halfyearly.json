@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:20:15.675537+00:00",
+  "updated": "2026-12-18T05:43:35.961199+00:00",
   "period": "halfyearly",
   "label": "半年",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "full_description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
-      "stars": 99128,
+      "stars": 99433,
       "stars_gained": 0,
-      "forks": 2871,
+      "forks": 2888,
       "topics": [
         "ai-agents",
         "deepseek",
@@ -26,7 +26,7 @@
         "openai-compatible"
       ],
       "created_at": "2026-09-24T16:17:19Z",
-      "updated_at": "2026-12-17T06:19:59Z",
+      "updated_at": "2026-12-18T05:42:57Z",
       "rank": 1
     },
     {
@@ -35,9 +35,9 @@
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "full_description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 59981,
+      "stars": 62064,
       "stars_gained": 0,
-      "forks": 2331,
+      "forks": 2404,
       "topics": [
         "ai-agent",
         "android",
@@ -52,7 +52,7 @@
         "llm"
       ],
       "created_at": "2026-10-25T08:09:52Z",
-      "updated_at": "2026-12-17T06:20:11Z",
+      "updated_at": "2026-12-18T05:43:32Z",
       "rank": 2
     },
     {
@@ -61,9 +61,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "full_description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 49633,
+      "stars": 49978,
       "stars_gained": 0,
-      "forks": 4674,
+      "forks": 4710,
       "topics": [
         "ai-agents",
         "chatgpt",
@@ -82,7 +82,7 @@
         "windows"
       ],
       "created_at": "2026-09-23T16:22:35Z",
-      "updated_at": "2026-12-17T06:19:06Z",
+      "updated_at": "2026-12-18T05:42:46Z",
       "rank": 3
     },
     {
@@ -91,9 +91,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "full_description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 44304,
+      "stars": 45333,
       "stars_gained": 0,
-      "forks": 15910,
+      "forks": 16299,
       "topics": [
         "ai",
         "ai-agents",
@@ -117,7 +117,7 @@
         "typescript"
       ],
       "created_at": "2026-10-08T21:14:39Z",
-      "updated_at": "2026-12-17T06:18:38Z",
+      "updated_at": "2026-12-18T05:38:25Z",
       "rank": 4
     },
     {
@@ -126,9 +126,9 @@
       "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
       "full_description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
       "language": "Python",
-      "stars": 36398,
+      "stars": 36417,
       "stars_gained": 0,
-      "forks": 3259,
+      "forks": 3263,
       "topics": [
         "calibration",
         "classification",
@@ -145,7 +145,7 @@
         "zero-shot"
       ],
       "created_at": "2026-09-18T04:46:33Z",
-      "updated_at": "2026-12-17T05:53:46Z",
+      "updated_at": "2026-12-18T04:08:40Z",
       "rank": 5
     },
     {
@@ -154,9 +154,9 @@
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
       "full_description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
       "language": "TypeScript",
-      "stars": 33096,
+      "stars": 33183,
       "stars_gained": 0,
-      "forks": 3956,
+      "forks": 3968,
       "topics": [
         "agentic-ai",
         "ai",
@@ -180,8 +180,31 @@
         "video-generation"
       ],
       "created_at": "2026-07-29T18:49:19Z",
-      "updated_at": "2026-12-17T06:01:17Z",
+      "updated_at": "2026-12-18T05:37:50Z",
       "rank": 6
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "full_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 31540,
+      "stars_gained": 0,
+      "forks": 2409,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "created_at": "2026-12-02T18:09:07Z",
+      "updated_at": "2026-12-18T05:43:22Z",
+      "rank": 7
     },
     {
       "name": "guillaumemeyer/watermarks-remover",
@@ -189,9 +212,9 @@
       "description": "A privacy-first app that strips AI watermarks from content you own.",
       "full_description": "A privacy-first app that strips AI watermarks from content you own.",
       "language": "Python",
-      "stars": 30695,
+      "stars": 30756,
       "stars_gained": 0,
-      "forks": 3402,
+      "forks": 3408,
       "topics": [
         "agent-skill",
         "ai",
@@ -210,30 +233,7 @@
         "watermarks"
       ],
       "created_at": "2026-08-11T16:32:38Z",
-      "updated_at": "2026-12-17T05:24:42Z",
-      "rank": 7
-    },
-    {
-      "name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "full_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "language": "Rust",
-      "stars": 30335,
-      "stars_gained": 0,
-      "forks": 2314,
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-17T06:17:29Z",
+      "updated_at": "2026-12-18T05:34:50Z",
       "rank": 8
     },
     {
@@ -242,9 +242,9 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "full_description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
-      "stars": 27519,
+      "stars": 27641,
       "stars_gained": 0,
-      "forks": 1403,
+      "forks": 1402,
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -268,7 +268,7 @@
         "vector-search"
       ],
       "created_at": "2026-06-30T04:32:45Z",
-      "updated_at": "2026-12-17T06:13:39Z",
+      "updated_at": "2026-12-18T05:31:12Z",
       "rank": 9
     },
     {
@@ -277,9 +277,9 @@
       "description": "Open-source plugin for designing and reviewing software with agents",
       "full_description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
-      "stars": 27421,
+      "stars": 27518,
       "stars_gained": 0,
-      "forks": 2051,
+      "forks": 2055,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -299,8 +299,41 @@
         "spec-driven-development"
       ],
       "created_at": "2026-09-13T16:31:06Z",
-      "updated_at": "2026-12-17T06:03:45Z",
+      "updated_at": "2026-12-18T05:38:24Z",
       "rank": 10
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "full_description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stars": 26998,
+      "stars_gained": 0,
+      "forks": 4750,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "created_at": "2026-12-15T00:03:35Z",
+      "updated_at": "2026-12-18T05:43:31Z",
+      "rank": 11
     },
     {
       "name": "DuarteSantos8/openGym",
@@ -308,9 +341,9 @@
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "full_description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "language": "JavaScript",
-      "stars": 26877,
+      "stars": 26947,
       "stars_gained": 0,
-      "forks": 3692,
+      "forks": 3702,
       "topics": [
         "apple-watch",
         "bodyweight",
@@ -334,8 +367,8 @@
         "workout-tracker"
       ],
       "created_at": "2026-07-18T20:41:24Z",
-      "updated_at": "2026-12-17T06:08:27Z",
-      "rank": 11
+      "updated_at": "2026-12-18T04:49:42Z",
+      "rank": 12
     },
     {
       "name": "tangency-labs/solidcraft",
@@ -343,9 +376,9 @@
       "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
       "full_description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
       "language": "Rust",
-      "stars": 21937,
+      "stars": 22069,
       "stars_gained": 0,
-      "forks": 3187,
+      "forks": 3208,
       "topics": [
         "3d-modeling",
         "brep",
@@ -358,40 +391,7 @@
         "wasm"
       ],
       "created_at": "2026-10-07T18:57:48Z",
-      "updated_at": "2026-12-17T06:02:51Z",
-      "rank": 12
-    },
-    {
-      "name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "full_description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "stars": 20752,
-      "stars_gained": 0,
-      "forks": 3733,
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-17T06:20:11Z",
+      "updated_at": "2026-12-18T05:38:41Z",
       "rank": 13
     },
     {
@@ -400,9 +400,9 @@
       "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
       "full_description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
       "language": "JavaScript",
-      "stars": 20610,
+      "stars": 20736,
       "stars_gained": 0,
-      "forks": 701,
+      "forks": 704,
       "topics": [
         "agent",
         "apps",
@@ -417,7 +417,7 @@
         "harness"
       ],
       "created_at": "2026-08-13T13:45:50Z",
-      "updated_at": "2026-12-17T06:16:23Z",
+      "updated_at": "2026-12-18T04:10:16Z",
       "rank": 14
     },
     {
@@ -426,9 +426,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "full_description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 17304,
+      "stars": 17532,
       "stars_gained": 0,
-      "forks": 1318,
+      "forks": 1334,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -452,7 +452,7 @@
         "whisper"
       ],
       "created_at": "2026-09-03T14:33:38Z",
-      "updated_at": "2026-12-17T06:08:17Z",
+      "updated_at": "2026-12-18T05:36:48Z",
       "rank": 15
     },
     {
@@ -461,9 +461,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "full_description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
-      "stars": 17152,
+      "stars": 17315,
       "stars_gained": 0,
-      "forks": 1451,
+      "forks": 1463,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -487,7 +487,7 @@
         "typescript"
       ],
       "created_at": "2026-11-16T12:10:36Z",
-      "updated_at": "2026-12-17T06:10:06Z",
+      "updated_at": "2026-12-18T05:40:37Z",
       "rank": 16
     },
     {
@@ -496,9 +496,9 @@
       "description": "Multiplayer agent harness for teams",
       "full_description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "stars": 16657,
+      "stars": 16665,
       "stars_gained": 0,
-      "forks": 2063,
+      "forks": 2065,
       "topics": [
         "ai",
         "assistant",
@@ -506,7 +506,7 @@
         "qm"
       ],
       "created_at": "2026-07-29T20:03:08Z",
-      "updated_at": "2026-12-17T03:41:56Z",
+      "updated_at": "2026-12-18T02:47:50Z",
       "rank": 17
     },
     {
@@ -515,9 +515,9 @@
       "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
       "full_description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
       "language": "TypeScript",
-      "stars": 16208,
+      "stars": 16220,
       "stars_gained": 0,
-      "forks": 1254,
+      "forks": 1256,
       "topics": [
         "chatgpt",
         "chatgpt-pro",
@@ -531,7 +531,7 @@
         "typescript"
       ],
       "created_at": "2026-07-26T13:04:44Z",
-      "updated_at": "2026-12-17T05:14:52Z",
+      "updated_at": "2026-12-18T04:46:13Z",
       "rank": 18
     },
     {
@@ -540,9 +540,9 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "full_description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
-      "stars": 15873,
+      "stars": 16043,
       "stars_gained": 0,
-      "forks": 2020,
+      "forks": 2038,
       "topics": [
         "ag-ui",
         "agent-governance",
@@ -553,7 +553,7 @@
         "mcp"
       ],
       "created_at": "2026-08-17T00:44:59Z",
-      "updated_at": "2026-12-17T06:18:21Z",
+      "updated_at": "2026-12-18T05:37:07Z",
       "rank": 19
     },
     {
@@ -562,9 +562,9 @@
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "full_description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "language": "TypeScript",
-      "stars": 15181,
+      "stars": 15295,
       "stars_gained": 0,
-      "forks": 2023,
+      "forks": 2038,
       "topics": [
         "ai",
         "ai-agent",
@@ -588,7 +588,7 @@
         "xlsx"
       ],
       "created_at": "2026-07-31T09:40:58Z",
-      "updated_at": "2026-12-17T06:15:24Z",
+      "updated_at": "2026-12-18T05:37:34Z",
       "rank": 20
     },
     {
@@ -597,9 +597,9 @@
       "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
       "full_description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
       "language": "Python",
-      "stars": 13595,
+      "stars": 13611,
       "stars_gained": 0,
-      "forks": 1917,
+      "forks": 1920,
       "topics": [
         "agent",
         "agentic-ai",
@@ -610,7 +610,7 @@
         "long-term-memory"
       ],
       "created_at": "2026-07-08T12:54:20Z",
-      "updated_at": "2026-12-17T06:14:43Z",
+      "updated_at": "2026-12-18T04:45:54Z",
       "rank": 21
     },
     {
@@ -619,9 +619,9 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "full_description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
-      "stars": 13325,
+      "stars": 13337,
       "stars_gained": 0,
-      "forks": 2071,
+      "forks": 2069,
       "topics": [
         "avx2",
         "c99",
@@ -645,7 +645,7 @@
         "zero-dependencies"
       ],
       "created_at": "2026-08-01T09:29:38Z",
-      "updated_at": "2026-12-17T00:05:14Z",
+      "updated_at": "2026-12-18T04:32:43Z",
       "rank": 22
     },
     {
@@ -654,9 +654,9 @@
       "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "full_description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "language": "Python",
-      "stars": 12456,
+      "stars": 12518,
       "stars_gained": 0,
-      "forks": 2274,
+      "forks": 2283,
       "topics": [
         "agent",
         "agent-skills",
@@ -669,7 +669,7 @@
         "saas"
       ],
       "created_at": "2026-10-03T12:07:49Z",
-      "updated_at": "2026-12-17T06:11:34Z",
+      "updated_at": "2026-12-18T05:09:56Z",
       "rank": 23
     },
     {
@@ -678,7 +678,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "full_description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
-      "stars": 12318,
+      "stars": 12468,
       "stars_gained": 0,
       "forks": 426,
       "topics": [
@@ -704,35 +704,8 @@
         "seo-mcp-server"
       ],
       "created_at": "2026-08-29T23:37:01Z",
-      "updated_at": "2026-12-17T06:11:16Z",
+      "updated_at": "2026-12-18T04:56:44Z",
       "rank": 24
-    },
-    {
-      "name": "KKKKhazix/AIHOT",
-      "url": "https://github.com/KKKKhazix/AIHOT",
-      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
-      "full_description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
-      "language": "TypeScript",
-      "stars": 12273,
-      "stars_gained": 0,
-      "forks": 2812,
-      "topics": [
-        "ai",
-        "chinese",
-        "content-curation",
-        "daily-digest",
-        "docker-compose",
-        "llm",
-        "mcp",
-        "news-aggregator",
-        "postgresql",
-        "rss",
-        "self-hosted",
-        "typescript"
-      ],
-      "created_at": "2026-09-28T23:40:05Z",
-      "updated_at": "2026-12-17T05:52:32Z",
-      "rank": 25
     },
     {
       "name": "doorlessai/stickman-video-director",
@@ -740,9 +713,9 @@
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "full_description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "language": "Python",
-      "stars": 12205,
+      "stars": 12361,
       "stars_gained": 0,
-      "forks": 2012,
+      "forks": 2040,
       "topics": [
         "agent-skills",
         "ai-animation-generator",
@@ -766,7 +739,34 @@
         "youtube-shorts"
       ],
       "created_at": "2026-08-03T07:44:33Z",
-      "updated_at": "2026-12-17T06:16:16Z",
+      "updated_at": "2026-12-18T05:41:00Z",
+      "rank": 25
+    },
+    {
+      "name": "KKKKhazix/AIHOT",
+      "url": "https://github.com/KKKKhazix/AIHOT",
+      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
+      "full_description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
+      "language": "TypeScript",
+      "stars": 12305,
+      "stars_gained": 0,
+      "forks": 2817,
+      "topics": [
+        "ai",
+        "chinese",
+        "content-curation",
+        "daily-digest",
+        "docker-compose",
+        "llm",
+        "mcp",
+        "news-aggregator",
+        "postgresql",
+        "rss",
+        "self-hosted",
+        "typescript"
+      ],
+      "created_at": "2026-09-28T23:40:05Z",
+      "updated_at": "2026-12-18T05:29:39Z",
       "rank": 26
     },
     {
@@ -775,9 +775,9 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "full_description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
-      "stars": 11999,
+      "stars": 12054,
       "stars_gained": 0,
-      "forks": 2159,
+      "forks": 2165,
       "topics": [
         "ai-agents",
         "ai-assistant",
@@ -801,7 +801,7 @@
         "typescript"
       ],
       "created_at": "2026-08-13T06:28:56Z",
-      "updated_at": "2026-12-17T06:12:45Z",
+      "updated_at": "2026-12-18T05:34:34Z",
       "rank": 27
     },
     {
@@ -810,9 +810,9 @@
       "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
       "full_description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
       "language": "TypeScript",
-      "stars": 11819,
+      "stars": 11826,
       "stars_gained": 0,
-      "forks": 1056,
+      "forks": 1057,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -833,7 +833,7 @@
         "tree-sitter"
       ],
       "created_at": "2026-07-03T13:44:21Z",
-      "updated_at": "2026-12-17T04:22:17Z",
+      "updated_at": "2026-12-18T04:24:54Z",
       "rank": 28
     },
     {
@@ -842,9 +842,9 @@
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "full_description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
-      "stars": 11572,
+      "stars": 11647,
       "stars_gained": 0,
-      "forks": 2592,
+      "forks": 2603,
       "topics": [
         "accessibility",
         "ai-agent",
@@ -856,7 +856,7 @@
         "mobile-agent"
       ],
       "created_at": "2026-10-29T14:34:07Z",
-      "updated_at": "2026-12-17T06:14:36Z",
+      "updated_at": "2026-12-18T05:16:22Z",
       "rank": 29
     },
     {
@@ -865,9 +865,9 @@
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "full_description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "language": "TypeScript",
-      "stars": 11277,
+      "stars": 11297,
       "stars_gained": 0,
-      "forks": 1553,
+      "forks": 1562,
       "topics": [
         "agent",
         "ai-agent",
@@ -884,7 +884,7 @@
         "windows"
       ],
       "created_at": "2026-07-22T17:49:34Z",
-      "updated_at": "2026-12-17T06:10:19Z",
+      "updated_at": "2026-12-18T05:05:20Z",
       "rank": 30
     }
   ]
