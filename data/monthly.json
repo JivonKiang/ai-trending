@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:28:26.385010+00:00",
+  "updated": "2026-12-21T06:00:09.000490+00:00",
   "period": "monthly",
   "label": "本月",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "full_description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 34256,
+      "stars": 36748,
       "stars_gained": 0,
-      "forks": 5848,
+      "forks": 6233,
       "topics": [
         "ai-agent",
         "claude",
@@ -34,7 +34,7 @@
         "windows"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-20T05:26:09Z",
+      "updated_at": "2026-12-21T05:59:28Z",
       "rank": 1
     },
     {
@@ -43,9 +43,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "full_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 33312,
+      "stars": 34384,
       "stars_gained": 0,
-      "forks": 2555,
+      "forks": 2624,
       "topics": [
         "3d",
         "3mf",
@@ -57,7 +57,7 @@
         "step"
       ],
       "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-20T05:28:10Z",
+      "updated_at": "2026-12-21T05:59:11Z",
       "rank": 2
     },
     {
@@ -66,9 +66,9 @@
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "full_description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stars": 10893,
+      "stars": 11053,
       "stars_gained": 0,
-      "forks": 800,
+      "forks": 808,
       "topics": [
         "ccpa",
         "cli",
@@ -78,6 +78,7 @@
         "lgpd",
         "mcp",
         "mcp-server",
+        "model-context-protocol",
         "opt-out",
         "personal-data",
         "pipeda",
@@ -86,7 +87,7 @@
         "python"
       ],
       "created_at": "2026-11-26T17:53:07Z",
-      "updated_at": "2026-12-20T05:27:30Z",
+      "updated_at": "2026-12-21T05:39:22Z",
       "rank": 3
     },
     {
@@ -95,9 +96,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "full_description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "language": "Assembly",
-      "stars": 9055,
+      "stars": 9257,
       "stars_gained": 0,
-      "forks": 1359,
+      "forks": 1381,
       "topics": [
         "assembly",
         "avx2",
@@ -115,7 +116,7 @@
         "x86-64"
       ],
       "created_at": "2026-11-25T07:28:51Z",
-      "updated_at": "2026-12-20T05:24:21Z",
+      "updated_at": "2026-12-21T05:46:23Z",
       "rank": 4
     },
     {
@@ -124,9 +125,9 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "full_description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8583,
+      "stars": 8736,
       "stars_gained": 0,
-      "forks": 829,
+      "forks": 838,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -140,7 +141,7 @@
         "rl-environment"
       ],
       "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-20T05:27:11Z",
+      "updated_at": "2026-12-21T05:59:38Z",
       "rank": 5
     },
     {
@@ -149,9 +150,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "full_description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 8160,
+      "stars": 8280,
       "stars_gained": 0,
-      "forks": 880,
+      "forks": 900,
       "topics": [
         "abliterated",
         "cli",
@@ -168,7 +169,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-20T05:00:43Z",
+      "updated_at": "2026-12-21T05:55:20Z",
       "rank": 6
     },
     {
@@ -177,9 +178,9 @@
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "full_description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
-      "stars": 7970,
+      "stars": 8095,
       "stars_gained": 0,
-      "forks": 636,
+      "forks": 648,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -203,7 +204,7 @@
         "typescript"
       ],
       "created_at": "2026-11-21T14:40:27Z",
-      "updated_at": "2026-12-20T05:27:57Z",
+      "updated_at": "2026-12-21T05:50:27Z",
       "rank": 7
     },
     {
@@ -212,9 +213,9 @@
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "full_description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "language": "TypeScript",
-      "stars": 7282,
+      "stars": 7345,
       "stars_gained": 0,
-      "forks": 1100,
+      "forks": 1108,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -238,7 +239,7 @@
         "wechat-minigame"
       ],
       "created_at": "2026-11-25T10:35:45Z",
-      "updated_at": "2026-12-20T05:02:35Z",
+      "updated_at": "2026-12-21T05:39:28Z",
       "rank": 8
     },
     {
@@ -247,9 +248,9 @@
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "full_description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stars": 4095,
+      "stars": 4620,
       "stars_gained": 0,
-      "forks": 447,
+      "forks": 502,
       "topics": [
         "codex",
         "computer-use",
@@ -271,7 +272,7 @@
         "windows"
       ],
       "created_at": "2026-12-15T09:45:49Z",
-      "updated_at": "2026-12-20T05:27:41Z",
+      "updated_at": "2026-12-21T05:59:25Z",
       "rank": 9
     },
     {
@@ -280,7 +281,7 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "full_description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 3759,
+      "stars": 3886,
       "stars_gained": 0,
       "forks": 269,
       "topics": [
@@ -306,7 +307,7 @@
         "xlsx"
       ],
       "created_at": "2026-12-02T12:46:30Z",
-      "updated_at": "2026-12-20T05:22:44Z",
+      "updated_at": "2026-12-21T05:53:42Z",
       "rank": 10
     },
     {
@@ -315,9 +316,9 @@
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "full_description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "language": "TypeScript",
-      "stars": 3538,
+      "stars": 3573,
       "stars_gained": 0,
-      "forks": 447,
+      "forks": 448,
       "topics": [
         "3d",
         "ai-companion",
@@ -341,7 +342,7 @@
         "windows"
       ],
       "created_at": "2026-11-21T15:49:31Z",
-      "updated_at": "2026-12-20T04:43:52Z",
+      "updated_at": "2026-12-21T05:47:59Z",
       "rank": 11
     },
     {
@@ -350,9 +351,9 @@
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "full_description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "language": "Rust",
-      "stars": 2559,
+      "stars": 2568,
       "stars_gained": 0,
-      "forks": 303,
+      "forks": 304,
       "topics": [
         "browser-extension",
         "downloader",
@@ -364,37 +365,8 @@
         "yt-dlp"
       ],
       "created_at": "2026-11-26T17:28:47Z",
-      "updated_at": "2026-12-20T05:03:00Z",
+      "updated_at": "2026-12-21T02:19:47Z",
       "rank": 12
-    },
-    {
-      "name": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "full_description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "language": "Rust",
-      "stars": 2282,
-      "stars_gained": 0,
-      "forks": 217,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "gemini-cli",
-        "grok",
-        "llm",
-        "overnight",
-        "productivity",
-        "rust",
-        "tokens"
-      ],
-      "created_at": "2026-12-08T11:07:44Z",
-      "updated_at": "2026-12-20T05:22:24Z",
-      "rank": 13
     },
     {
       "name": "future-agi/omega",
@@ -402,9 +374,9 @@
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "full_description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stars": 2236,
+      "stars": 2510,
       "stars_gained": 0,
-      "forks": 74,
+      "forks": 90,
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -416,7 +388,32 @@
         "typescript"
       ],
       "created_at": "2026-12-10T07:24:56Z",
-      "updated_at": "2026-12-20T05:23:18Z",
+      "updated_at": "2026-12-21T05:56:36Z",
+      "rank": 13
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+      "full_description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+      "language": "Python",
+      "stars": 2503,
+      "stars_gained": 0,
+      "forks": 217,
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "created_at": "2026-12-18T20:56:48Z",
+      "updated_at": "2026-12-21T05:57:47Z",
       "rank": 14
     },
     {
@@ -425,9 +422,9 @@
       "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
       "full_description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
       "language": "Python",
-      "stars": 2012,
+      "stars": 2393,
       "stars_gained": 0,
-      "forks": 323,
+      "forks": 376,
       "topics": [
         "ai-assistant",
         "jarvis",
@@ -448,8 +445,37 @@
         "windows"
       ],
       "created_at": "2026-11-28T06:10:41Z",
-      "updated_at": "2026-12-20T05:23:25Z",
+      "updated_at": "2026-12-21T05:58:56Z",
       "rank": 15
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "full_description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "stars": 2366,
+      "stars_gained": 0,
+      "forks": 221,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "created_at": "2026-12-08T11:07:44Z",
+      "updated_at": "2026-12-21T05:57:56Z",
+      "rank": 16
     },
     {
       "name": "nexu-io/opentv",
@@ -457,9 +483,9 @@
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "full_description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stars": 1649,
+      "stars": 1852,
       "stars_gained": 0,
-      "forks": 346,
+      "forks": 384,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -483,8 +509,8 @@
         "video-generation"
       ],
       "created_at": "2026-12-14T16:35:31Z",
-      "updated_at": "2026-12-20T05:24:44Z",
-      "rank": 16
+      "updated_at": "2026-12-21T05:57:13Z",
+      "rank": 17
     },
     {
       "name": "EL4CTEO/rust-blender-mcp",
@@ -492,9 +518,9 @@
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
       "full_description": "Blender MCP, in Rust. 20x faster tool calls.",
       "language": "Rust",
-      "stars": 1632,
+      "stars": 1667,
       "stars_gained": 0,
-      "forks": 121,
+      "forks": 126,
       "topics": [
         "3d",
         "3d-modeling",
@@ -513,8 +539,36 @@
         "rust"
       ],
       "created_at": "2026-12-03T19:33:16Z",
-      "updated_at": "2026-12-20T05:27:43Z",
-      "rank": 17
+      "updated_at": "2026-12-21T05:02:44Z",
+      "rank": 18
+    },
+    {
+      "name": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "full_description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars": 1649,
+      "stars_gained": 0,
+      "forks": 177,
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "multimodal",
+        "ontology",
+        "rag",
+        "rust",
+        "yuniverse"
+      ],
+      "created_at": "2026-12-06T03:33:08Z",
+      "updated_at": "2026-12-21T05:49:15Z",
+      "rank": 19
     },
     {
       "name": "seeARMS/keystone",
@@ -522,9 +576,9 @@
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "full_description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "language": "Python",
-      "stars": 1616,
+      "stars": 1630,
       "stars_gained": 0,
-      "forks": 182,
+      "forks": 185,
       "topics": [
         "ai-key",
         "ai-port",
@@ -548,8 +602,8 @@
         "unraid"
       ],
       "created_at": "2026-12-01T19:40:17Z",
-      "updated_at": "2026-12-20T02:31:26Z",
-      "rank": 18
+      "updated_at": "2026-12-21T02:44:27Z",
+      "rank": 20
     },
     {
       "name": "NVlabs/nanolize",
@@ -557,9 +611,9 @@
       "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
       "full_description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
-      "stars": 1525,
+      "stars": 1560,
       "stars_gained": 0,
-      "forks": 91,
+      "forks": 98,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -570,8 +624,8 @@
         "token-efficiency"
       ],
       "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-20T05:18:34Z",
-      "rank": 19
+      "updated_at": "2026-12-21T04:26:13Z",
+      "rank": 21
     },
     {
       "name": "Gradiated/grad",
@@ -579,9 +633,9 @@
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "full_description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "language": "Python",
-      "stars": 1514,
+      "stars": 1543,
       "stars_gained": 0,
-      "forks": 88,
+      "forks": 91,
       "topics": [
         "ai",
         "fine-tuning",
@@ -593,82 +647,38 @@
         "training"
       ],
       "created_at": "2026-11-26T23:13:51Z",
-      "updated_at": "2026-12-20T05:07:13Z",
-      "rank": 20
-    },
-    {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "full_description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "language": "Python",
-      "stars": 1502,
-      "stars_gained": 0,
-      "forks": 137,
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-20T05:27:19Z",
-      "rank": 21
-    },
-    {
-      "name": "gogoymh/ontology-anything",
-      "url": "https://github.com/gogoymh/ontology-anything",
-      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "full_description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "language": "Rust",
-      "stars": 1360,
-      "stars_gained": 0,
-      "forks": 152,
-      "topics": [
-        "ai-agents",
-        "entity-extraction",
-        "grpc",
-        "information-extraction",
-        "json-ld",
-        "knowledge-graph",
-        "llm",
-        "mcp",
-        "multimodal",
-        "ontology",
-        "rag",
-        "rust",
-        "yuniverse"
-      ],
-      "created_at": "2026-12-06T03:33:08Z",
-      "updated_at": "2026-12-20T05:11:29Z",
+      "updated_at": "2026-12-21T05:21:22Z",
       "rank": 22
     },
     {
-      "name": "sous-labs/songe",
-      "url": "https://github.com/sous-labs/songe",
-      "description": "A training engine for your local model, using your idle compute",
-      "full_description": "A training engine for your local model, using your idle compute",
-      "language": "Python",
-      "stars": 1354,
+      "name": "chen9965/shift",
+      "url": "https://github.com/chen9965/shift",
+      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "full_description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "language": "JavaScript",
+      "stars": 1392,
       "stars_gained": 0,
-      "forks": 114,
+      "forks": 97,
       "topics": [
-        "coding-agents",
-        "distillation",
-        "fine-tuning",
-        "llm",
-        "local-llm",
-        "lora",
-        "mlx"
+        "agent-harness",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "git-worktree",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent",
+        "opencode",
+        "parallel-processing",
+        "swe-bench",
+        "typescript"
       ],
-      "created_at": "2026-11-20T11:01:20Z",
-      "updated_at": "2026-12-20T00:51:25Z",
+      "created_at": "2026-11-30T17:27:36Z",
+      "updated_at": "2026-12-21T00:11:42Z",
       "rank": 23
     },
     {
@@ -677,9 +687,9 @@
       "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
       "full_description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
       "language": "Rust",
-      "stars": 1319,
+      "stars": 1333,
       "stars_gained": 0,
-      "forks": 183,
+      "forks": 184,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -703,7 +713,7 @@
         "xss"
       ],
       "created_at": "2026-11-22T16:44:10Z",
-      "updated_at": "2026-12-20T05:03:22Z",
+      "updated_at": "2026-12-21T05:39:03Z",
       "rank": 24
     },
     {
@@ -712,9 +722,9 @@
       "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "full_description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "language": "Python",
-      "stars": 1296,
+      "stars": 1299,
       "stars_gained": 0,
-      "forks": 78,
+      "forks": 77,
       "topics": [
         "agent-memory",
         "ai-agent",
@@ -731,7 +741,7 @@
         "windows-automation"
       ],
       "created_at": "2026-12-03T11:33:09Z",
-      "updated_at": "2026-12-20T01:32:27Z",
+      "updated_at": "2026-12-20T21:32:48Z",
       "rank": 25
     },
     {
@@ -740,7 +750,7 @@
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "full_description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "language": "Python",
-      "stars": 1194,
+      "stars": 1215,
       "stars_gained": 0,
       "forks": 141,
       "topics": [
@@ -762,8 +772,68 @@
         "trading-bot"
       ],
       "created_at": "2026-12-11T21:31:11Z",
-      "updated_at": "2026-12-20T04:22:30Z",
+      "updated_at": "2026-12-21T05:50:47Z",
       "rank": 26
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "full_description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "language": "Go",
+      "stars": 1207,
+      "stars_gained": 0,
+      "forks": 84,
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "created_at": "2026-12-17T04:27:51Z",
+      "updated_at": "2026-12-21T05:45:56Z",
+      "rank": 27
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "full_description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "stars": 1191,
+      "stars_gained": 0,
+      "forks": 339,
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "mcp-server",
+        "multimodal",
+        "pretraining"
+      ],
+      "created_at": "2026-12-19T21:14:14Z",
+      "updated_at": "2026-12-21T05:59:04Z",
+      "rank": 28
     },
     {
       "name": "chanke17/KuroCat",
@@ -797,43 +867,8 @@
         "windows"
       ],
       "created_at": "2026-11-23T01:06:18Z",
-      "updated_at": "2026-12-20T04:44:05Z",
-      "rank": 27
-    },
-    {
-      "name": "web-casa/divemakeup",
-      "url": "https://github.com/web-casa/divemakeup",
-      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "full_description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "language": "Go",
-      "stars": 1078,
-      "stars_gained": 0,
-      "forks": 72,
-      "topics": [
-        "ai-agent",
-        "byok",
-        "computer-use",
-        "computer-use-agent",
-        "desktop-agent",
-        "desktop-automation",
-        "gemini-live",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "mygo",
-        "ollama",
-        "openai-skydive",
-        "realtime-ai",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "created_at": "2026-12-17T04:27:51Z",
-      "updated_at": "2026-12-20T05:09:44Z",
-      "rank": 28
+      "updated_at": "2026-12-21T03:23:15Z",
+      "rank": 29
     },
     {
       "name": "sherwinvishesh/Intelligent-Model-Router",
@@ -841,9 +876,9 @@
       "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
       "full_description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
       "language": "Python",
-      "stars": 1073,
+      "stars": 1109,
       "stars_gained": 0,
-      "forks": 158,
+      "forks": 157,
       "topics": [
         "ai",
         "ai-agents",
@@ -862,36 +897,7 @@
         "python"
       ],
       "created_at": "2026-11-25T20:49:21Z",
-      "updated_at": "2026-12-20T05:26:17Z",
-      "rank": 29
-    },
-    {
-      "name": "sherwinvishesh/clara",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "full_description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "language": "TypeScript",
-      "stars": 1067,
-      "stars_gained": 0,
-      "forks": 165,
-      "topics": [
-        "agile",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
-        "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
-      ],
-      "created_at": "2026-11-26T23:46:06Z",
-      "updated_at": "2026-12-19T20:46:45Z",
+      "updated_at": "2026-12-21T05:51:52Z",
       "rank": 30
     }
   ]
