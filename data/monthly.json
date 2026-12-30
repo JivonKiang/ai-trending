@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:30:59.640350+00:00",
+  "updated": "2026-12-30T06:57:54.336810+00:00",
   "period": "monthly",
   "label": "本月",
   "count": 30,
@@ -10,9 +10,9 @@
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "full_description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 46511,
+      "stars": 47241,
       "stars_gained": 0,
-      "forks": 7617,
+      "forks": 7723,
       "topics": [
         "ai-agent",
         "claude",
@@ -34,7 +34,7 @@
         "windows"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-29T07:29:35Z",
+      "updated_at": "2026-12-30T06:57:46Z",
       "rank": 1
     },
     {
@@ -43,9 +43,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "full_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 41443,
+      "stars": 42088,
       "stars_gained": 0,
-      "forks": 3171,
+      "forks": 3221,
       "topics": [
         "3d",
         "3mf",
@@ -57,7 +57,7 @@
         "step"
       ],
       "created_at": "2026-12-02T18:09:07Z",
-      "updated_at": "2026-12-29T07:29:53Z",
+      "updated_at": "2026-12-30T06:57:23Z",
       "rank": 2
     },
     {
@@ -66,9 +66,9 @@
       "description": "Game-Anything: Play Games. Learn Anything",
       "full_description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 9919,
+      "stars": 10033,
       "stars_gained": 0,
-      "forks": 982,
+      "forks": 1000,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -82,7 +82,7 @@
         "rl-environment"
       ],
       "created_at": "2026-12-06T05:12:35Z",
-      "updated_at": "2026-12-29T07:19:10Z",
+      "updated_at": "2026-12-30T06:49:54Z",
       "rank": 3
     },
     {
@@ -91,9 +91,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "full_description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 9465,
+      "stars": 9708,
       "stars_gained": 0,
-      "forks": 1046,
+      "forks": 1071,
       "topics": [
         "abliterated",
         "cli",
@@ -110,7 +110,7 @@
         "uncensored-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-29T07:27:59Z",
+      "updated_at": "2026-12-30T06:54:06Z",
       "rank": 4
     },
     {
@@ -119,9 +119,9 @@
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "full_description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stars": 7329,
+      "stars": 7835,
       "stars_gained": 0,
-      "forks": 166,
+      "forks": 173,
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -133,7 +133,7 @@
         "typescript"
       ],
       "created_at": "2026-12-10T07:24:56Z",
-      "updated_at": "2026-12-29T07:27:02Z",
+      "updated_at": "2026-12-30T06:57:15Z",
       "rank": 5
     },
     {
@@ -142,9 +142,9 @@
       "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
       "full_description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
       "language": "Rust",
-      "stars": 6946,
+      "stars": 7150,
       "stars_gained": 0,
-      "forks": 782,
+      "forks": 809,
       "topics": [
         "claude-code",
         "codex",
@@ -168,8 +168,58 @@
         "windows"
       ],
       "created_at": "2026-12-15T09:45:49Z",
-      "updated_at": "2026-12-29T07:30:23Z",
+      "updated_at": "2026-12-30T06:55:59Z",
       "rank": 6
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "full_description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 5100,
+      "stars_gained": 0,
+      "forks": 385,
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "created_at": "2026-12-25T22:36:33Z",
+      "updated_at": "2026-12-30T06:55:03Z",
+      "rank": 7
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "full_description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "language": "Python",
+      "stars": 5042,
+      "stars_gained": 0,
+      "forks": 478,
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "created_at": "2026-12-18T20:56:48Z",
+      "updated_at": "2026-12-30T06:49:21Z",
+      "rank": 8
     },
     {
       "name": "mrnote-ai/MRNote",
@@ -177,9 +227,9 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "full_description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 4751,
+      "stars": 4857,
       "stars_gained": 0,
-      "forks": 277,
+      "forks": 280,
       "topics": [
         "ai",
         "app",
@@ -203,57 +253,7 @@
         "xlsx"
       ],
       "created_at": "2026-12-02T12:46:30Z",
-      "updated_at": "2026-12-29T07:22:33Z",
-      "rank": 7
-    },
-    {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "full_description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "language": "Python",
-      "stars": 4674,
-      "stars_gained": 0,
-      "forks": 426,
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-29T07:21:48Z",
-      "rank": 8
-    },
-    {
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "full_description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "language": "JavaScript",
-      "stars": 4468,
-      "stars_gained": 0,
-      "forks": 316,
-      "topics": [
-        "automation",
-        "blood",
-        "browser",
-        "cdp",
-        "headless-browser",
-        "mcp",
-        "playwright",
-        "puppeteer",
-        "selenium",
-        "web-scraping"
-      ],
-      "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-29T07:28:43Z",
+      "updated_at": "2026-12-30T06:53:44Z",
       "rank": 9
     },
     {
@@ -262,9 +262,9 @@
       "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "full_description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
-      "stars": 4407,
+      "stars": 4517,
       "stars_gained": 0,
-      "forks": 357,
+      "forks": 372,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -277,7 +277,7 @@
         "token-efficiency"
       ],
       "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-29T07:30:14Z",
+      "updated_at": "2026-12-30T06:55:00Z",
       "rank": 10
     },
     {
@@ -286,9 +286,9 @@
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "full_description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stars": 3285,
+      "stars": 3355,
       "stars_gained": 0,
-      "forks": 262,
+      "forks": 266,
       "topics": [
         "ai",
         "apple-silicon",
@@ -302,7 +302,7 @@
         "voice-control"
       ],
       "created_at": "2026-12-19T22:45:06Z",
-      "updated_at": "2026-12-29T07:12:56Z",
+      "updated_at": "2026-12-30T06:42:58Z",
       "rank": 11
     },
     {
@@ -311,9 +311,9 @@
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "full_description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "language": "Rust",
-      "stars": 2928,
+      "stars": 2966,
       "stars_gained": 0,
-      "forks": 267,
+      "forks": 271,
       "topics": [
         "ai",
         "ai-agents",
@@ -331,7 +331,7 @@
         "tokens"
       ],
       "created_at": "2026-12-08T11:07:44Z",
-      "updated_at": "2026-12-29T06:16:34Z",
+      "updated_at": "2026-12-30T06:24:45Z",
       "rank": 12
     },
     {
@@ -340,9 +340,9 @@
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "full_description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stars": 2811,
+      "stars": 2890,
       "stars_gained": 0,
-      "forks": 573,
+      "forks": 595,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -366,43 +366,8 @@
         "video-generation"
       ],
       "created_at": "2026-12-14T16:35:31Z",
-      "updated_at": "2026-12-29T07:27:15Z",
+      "updated_at": "2026-12-30T06:47:44Z",
       "rank": 13
-    },
-    {
-      "name": "yushu-ing/MacOverseas",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "full_description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "language": "Swift",
-      "stars": 2004,
-      "stars_gained": 0,
-      "forks": 138,
-      "topics": [
-        "appkit",
-        "apple-intelligence",
-        "apple-maps",
-        "apple-news",
-        "apple-silicon",
-        "cat-app",
-        "chatgpt",
-        "claude",
-        "deepseek",
-        "gemini",
-        "icloud-private-relay",
-        "liquid-glass",
-        "llm",
-        "macos",
-        "macos-app",
-        "macos-utility",
-        "qwen",
-        "siri",
-        "swift",
-        "unlock"
-      ],
-      "created_at": "2026-12-16T07:40:07Z",
-      "updated_at": "2026-12-29T06:42:25Z",
-      "rank": 14
     },
     {
       "name": "mirabase/mirabase",
@@ -410,9 +375,9 @@
       "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
       "full_description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
       "language": "TypeScript",
-      "stars": 1998,
+      "stars": 2096,
       "stars_gained": 0,
-      "forks": 140,
+      "forks": 149,
       "topics": [
         "agent-context",
         "agent-memory",
@@ -436,35 +401,72 @@
         "versioning"
       ],
       "created_at": "2026-12-07T09:34:39Z",
-      "updated_at": "2026-12-29T07:24:08Z",
+      "updated_at": "2026-12-30T06:30:00Z",
+      "rank": 14
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "full_description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2091,
+      "stars_gained": 0,
+      "forks": 52,
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "created_at": "2026-12-29T09:47:29Z",
+      "updated_at": "2026-12-30T06:56:56Z",
       "rank": 15
     },
     {
-      "name": "gogoymh/ontology-anything",
-      "url": "https://github.com/gogoymh/ontology-anything",
-      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "full_description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "language": "Rust",
-      "stars": 1959,
+      "name": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "full_description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "language": "Swift",
+      "stars": 2026,
       "stars_gained": 0,
-      "forks": 220,
+      "forks": 141,
       "topics": [
-        "ai-agents",
-        "entity-extraction",
-        "grpc",
-        "information-extraction",
-        "json-ld",
-        "knowledge-graph",
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon",
+        "cat-app",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "icloud-private-relay",
+        "liquid-glass",
         "llm",
-        "mcp",
-        "multimodal",
-        "ontology",
-        "rag",
-        "rust",
-        "yuniverse"
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "qwen",
+        "siri",
+        "swift",
+        "unlock"
       ],
-      "created_at": "2026-12-06T03:33:08Z",
-      "updated_at": "2026-12-29T06:21:41Z",
+      "created_at": "2026-12-16T07:40:07Z",
+      "updated_at": "2026-12-30T06:28:21Z",
       "rank": 16
     },
     {
@@ -473,9 +475,9 @@
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "full_description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "language": "Rust",
-      "stars": 1940,
+      "stars": 2016,
       "stars_gained": 0,
-      "forks": 185,
+      "forks": 195,
       "topics": [
         "ai-agents",
         "app-store",
@@ -499,8 +501,63 @@
         "windows"
       ],
       "created_at": "2026-12-14T13:17:13Z",
-      "updated_at": "2026-12-29T07:26:54Z",
+      "updated_at": "2026-12-30T06:46:27Z",
       "rank": 17
+    },
+    {
+      "name": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "full_description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars": 1974,
+      "stars_gained": 0,
+      "forks": 220,
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "multimodal",
+        "ontology",
+        "rag",
+        "rust",
+        "yuniverse"
+      ],
+      "created_at": "2026-12-06T03:33:08Z",
+      "updated_at": "2026-12-30T05:57:46Z",
+      "rank": 18
+    },
+    {
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "full_description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "language": "Python",
+      "stars": 1966,
+      "stars_gained": 0,
+      "forks": 96,
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "created_at": "2026-12-20T12:23:43Z",
+      "updated_at": "2026-12-30T06:51:12Z",
+      "rank": 19
     },
     {
       "name": "KrisWuli006/k-graph-saas",
@@ -508,9 +565,9 @@
       "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
       "full_description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
       "language": "Python",
-      "stars": 1932,
+      "stars": 1942,
       "stars_gained": 0,
-      "forks": 91,
+      "forks": 97,
       "topics": [
         "document-qa",
         "entity-extraction",
@@ -531,8 +588,8 @@
         "vector-search"
       ],
       "created_at": "2026-12-10T00:58:14Z",
-      "updated_at": "2026-12-29T07:08:56Z",
-      "rank": 18
+      "updated_at": "2026-12-30T05:07:31Z",
+      "rank": 20
     },
     {
       "name": "Sudhendra/pretrain-index",
@@ -540,9 +597,9 @@
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "full_description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stars": 1835,
+      "stars": 1840,
       "stars_gained": 0,
-      "forks": 478,
+      "forks": 480,
       "topics": [
         "ai-agents",
         "cloudflare-pages",
@@ -556,8 +613,8 @@
         "pretraining"
       ],
       "created_at": "2026-12-19T21:14:14Z",
-      "updated_at": "2026-12-29T06:01:26Z",
-      "rank": 19
+      "updated_at": "2026-12-29T22:06:24Z",
+      "rank": 21
     },
     {
       "name": "EL4CTEO/rust-blender-mcp",
@@ -565,9 +622,9 @@
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
       "full_description": "Blender MCP, in Rust. 20x faster tool calls.",
       "language": "Rust",
-      "stars": 1816,
+      "stars": 1833,
       "stars_gained": 0,
-      "forks": 136,
+      "forks": 139,
       "topics": [
         "3d",
         "3d-modeling",
@@ -586,8 +643,8 @@
         "rust"
       ],
       "created_at": "2026-12-03T19:33:16Z",
-      "updated_at": "2026-12-29T04:31:53Z",
-      "rank": 20
+      "updated_at": "2026-12-30T06:06:23Z",
+      "rank": 22
     },
     {
       "name": "seeARMS/keystone",
@@ -595,7 +652,7 @@
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "full_description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "language": "Python",
-      "stars": 1763,
+      "stars": 1766,
       "stars_gained": 0,
       "forks": 202,
       "topics": [
@@ -621,8 +678,8 @@
         "unraid"
       ],
       "created_at": "2026-12-01T19:40:17Z",
-      "updated_at": "2026-12-29T00:11:44Z",
-      "rank": 21
+      "updated_at": "2026-12-29T22:00:03Z",
+      "rank": 23
     },
     {
       "name": "web-casa/divemakeup",
@@ -630,9 +687,9 @@
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "full_description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "language": "Go",
-      "stars": 1566,
+      "stars": 1599,
       "stars_gained": 0,
-      "forks": 119,
+      "forks": 122,
       "topics": [
         "ai-agent",
         "byok",
@@ -656,39 +713,8 @@
         "windows"
       ],
       "created_at": "2026-12-17T04:27:51Z",
-      "updated_at": "2026-12-29T07:20:53Z",
-      "rank": 22
-    },
-    {
-      "name": "chen9965/shift",
-      "url": "https://github.com/chen9965/shift",
-      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-      "full_description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-      "language": "JavaScript",
-      "stars": 1422,
-      "stars_gained": 0,
-      "forks": 203,
-      "topics": [
-        "agent-harness",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "deepseek",
-        "developer-tools",
-        "git-worktree",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "multi-agent",
-        "opencode",
-        "parallel-processing",
-        "swe-bench",
-        "typescript"
-      ],
-      "created_at": "2026-11-30T17:27:36Z",
-      "updated_at": "2026-12-29T04:39:17Z",
-      "rank": 23
+      "updated_at": "2026-12-30T06:50:08Z",
+      "rank": 24
     },
     {
       "name": "xuliang2024/lowb",
@@ -696,9 +722,9 @@
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
       "full_description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
       "language": "TypeScript",
-      "stars": 1419,
+      "stars": 1481,
       "stars_gained": 0,
-      "forks": 167,
+      "forks": 176,
       "topics": [
         "ai",
         "ai-agent",
@@ -722,8 +748,63 @@
         "vite"
       ],
       "created_at": "2026-12-16T14:46:24Z",
-      "updated_at": "2026-12-29T07:28:54Z",
-      "rank": 24
+      "updated_at": "2026-12-30T06:51:26Z",
+      "rank": 25
+    },
+    {
+      "name": "starixs/StarDive",
+      "url": "https://github.com/starixs/StarDive",
+      "description": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
+      "full_description": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
+      "language": "Python",
+      "stars": 1457,
+      "stars_gained": 0,
+      "forks": 184,
+      "topics": [
+        "computer-use",
+        "desktop-agent",
+        "doubao",
+        "freefall",
+        "freefall-alternative",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "qwen",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "windows"
+      ],
+      "created_at": "2026-12-16T02:20:42Z",
+      "updated_at": "2026-12-30T06:53:34Z",
+      "rank": 26
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "full_description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python",
+      "stars": 1450,
+      "stars_gained": 0,
+      "forks": 177,
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
+      ],
+      "created_at": "2026-12-12T03:51:51Z",
+      "updated_at": "2026-12-30T06:53:17Z",
+      "rank": 27
     },
     {
       "name": "TargetZero1/paperbat",
@@ -731,9 +812,9 @@
       "description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
       "full_description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
       "language": "Rust",
-      "stars": 1373,
+      "stars": 1435,
       "stars_gained": 0,
-      "forks": 95,
+      "forks": 106,
       "topics": [
         "adobe-acrobat",
         "adobe-acrobat-alternative",
@@ -757,69 +838,39 @@
         "webassembly"
       ],
       "created_at": "2026-12-09T19:52:19Z",
-      "updated_at": "2026-12-29T07:23:53Z",
-      "rank": 25
+      "updated_at": "2026-12-30T06:35:19Z",
+      "rank": 28
     },
     {
-      "name": "starixs/StarDive",
-      "url": "https://github.com/starixs/StarDive",
-      "description": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island,  stardive语音控电脑",
-      "full_description": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island,  stardive语音控电脑",
-      "language": "Python",
-      "stars": 1368,
+      "name": "chen9965/shift",
+      "url": "https://github.com/chen9965/shift",
+      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "full_description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "language": "JavaScript",
+      "stars": 1420,
       "stars_gained": 0,
-      "forks": 171,
+      "forks": 203,
       "topics": [
-        "ai-agent",
-        "chinese",
-        "computer-use",
-        "desktop-agent",
-        "doubao",
-        "doubao-seed",
-        "gui-agent",
-        "local-llm",
-        "macos",
-        "macos-automation",
-        "mcp",
-        "openai-skydive",
-        "qwen",
-        "skydive",
-        "skydive-alternative",
-        "stardive",
-        "voice-agent",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "created_at": "2026-12-16T02:20:42Z",
-      "updated_at": "2026-12-29T07:27:54Z",
-      "rank": 26
-    },
-    {
-      "name": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "full_description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "language": "Python",
-      "stars": 1344,
-      "stars_gained": 0,
-      "forks": 169,
-      "topics": [
-        "ai-coding",
-        "antigravity",
+        "agent-harness",
+        "ai-agents",
         "claude-code",
         "codex",
-        "cursor",
-        "gemini",
-        "geminidock",
-        "macos",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "git-worktree",
         "mcp",
-        "subagent",
-        "swift"
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent",
+        "opencode",
+        "parallel-processing",
+        "swe-bench",
+        "typescript"
       ],
-      "created_at": "2026-12-12T03:51:51Z",
-      "updated_at": "2026-12-29T07:17:31Z",
-      "rank": 27
+      "created_at": "2026-11-30T17:27:36Z",
+      "updated_at": "2026-12-29T19:48:45Z",
+      "rank": 29
     },
     {
       "name": "qybaihe/skyphone",
@@ -827,9 +878,9 @@
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "full_description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "language": "Rust",
-      "stars": 1335,
+      "stars": 1357,
       "stars_gained": 0,
-      "forks": 197,
+      "forks": 201,
       "topics": [
         "adb",
         "ai-agent",
@@ -848,62 +899,7 @@
         "webrtc"
       ],
       "created_at": "2026-12-20T16:38:28Z",
-      "updated_at": "2026-12-29T06:26:03Z",
-      "rank": 28
-    },
-    {
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "full_description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "language": "Python",
-      "stars": 1293,
-      "stars_gained": 0,
-      "forks": 76,
-      "topics": [
-        "agent-memory",
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "dictation",
-        "docker",
-        "hermes-agent",
-        "mcp",
-        "telegram",
-        "telegram-bot",
-        "whisper",
-        "windows",
-        "windows-automation"
-      ],
-      "created_at": "2026-12-03T11:33:09Z",
-      "updated_at": "2026-12-29T03:29:20Z",
-      "rank": 29
-    },
-    {
-      "name": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "full_description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "language": "Python",
-      "stars": 1287,
-      "stars_gained": 0,
-      "forks": 78,
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
-      ],
-      "created_at": "2026-12-20T12:23:43Z",
-      "updated_at": "2026-12-29T07:25:20Z",
+      "updated_at": "2026-12-30T03:45:16Z",
       "rank": 30
     }
   ]
